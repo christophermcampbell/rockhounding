@@ -1,0 +1,1147 @@
+{
+ "generated": "December 20, 2026",
+ "rocks": [
+  {
+   "id": "ae6c1221-2d37-422e-862e-b0e264da0d4b",
+   "name": "Fossil shell (brachiopod or clam mold)",
+   "type": "Fossil",
+   "count": 1,
+   "stage": "Raw",
+   "color": "Dark brown-black with white vein lines",
+   "where": "Salted mine (gem-mining bucket)",
+   "date": "2026-12-19",
+   "notes": "Both shell halves closed, about 2 in. wide. White lines are mineral-filled cracks. Don't tumble.",
+   "guide": {
+    "avoid": [
+     "No vinegar or other acids.",
+     "Don't tumble or sand."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Store in a padded box; thin shells crack when knocked around in a drawer.",
+     "Glue or stabilize cracks with Paraloid B-72 (reversible with acetone).",
+     "The white lines are mineral-filled cracks; they're stable, but don't pry at them."
+    ],
+    "cleaning": [
+     "Dry-brush first, then a soft toothbrush with plain water and a drop of dish soap.",
+     "Wash over a bucket, not the sink: fossil clay can set up in drainpipes.",
+     "Pick out packed dirt with a wooden toothpick; metal picks scratch shell.",
+     "Skip vinegar: fossil shells are calcium carbonate and acid eats them along with the dirt."
+    ],
+    "dontTumbleWith": [
+     "Anything"
+    ],
+    "rotary": {
+     "bits": [],
+     "steps": [
+      "No rotary work: both closed valves together are the nice part of this specimen.",
+      "If you want rotary-tool practice, use loose fossil fragments, petrified wood or jasper instead."
+     ],
+     "verdict": "No"
+    },
+    "similar": [
+     {
+      "q": "fossil brachiopod both valves",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=fossil+brachiopod+both+valves"
+     },
+     {
+      "q": "fossil brachiopod both valves",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=fossil+brachiopod+both+valves"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Coon Creek Science Center: fossil cleaning and preparation",
+      "u": "https://investiture.utm.edu/offices-and-services/coon-creek-science-center/fossil-cleaning-and-preparation.php"
+     },
+     {
+      "t": "The Fossil Forum: calcite fossils react to acids",
+      "u": "https://thefossilforum.com/topic/142391-tips-for-effective-safe-cleaning-of-echinoids-lovenia-woodsii"
+     }
+    ],
+    "tumbleNote": "",
+    "tumbleVerdict": "Never tumble",
+    "tumbleWith": [],
+    "updated": "2026-12-20",
+    "videos": [
+     {
+      "n": "Easy cleaning of fossils like teeth and shells.",
+      "t": "How to clean your fossils (Charleston Fossil Adventures)",
+      "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
+     }
+    ]
+   },
+   "photos": [
+    "photos/5029d246faaa3f67fcedc23656072fb1.jpg"
+   ]
+  },
+  {
+   "id": "de3559d9-d162-4b0c-9a33-90b0daf5a7c3",
+   "name": "Fossil vertebra (centrum), possibly dinosaur",
+   "type": "Fossil",
+   "count": 1,
+   "stage": "Raw",
+   "color": "Dark brown to gray-brown with lighter tan speckling",
+   "where": "Salted mine (gem-mining bucket)",
+   "date": "2026-12-20",
+   "notes": "I believe it’s a dinosaur vertebrae\nClaude: Definitely fossil bone (about 95% sure); a vertebra about 70-75% (main look-alike is a toe bone); dinosaur about 30-40%. The deep pocket on one side may be a pneumatic opening (pleurocoel), a dinosaur sign, or just damage. Checks: a pocket on BOTH sides = strong dinosaur sign; one end cupped and the other ball-shaped = crocodile. Dark glossy bone like this often comes from Morocco's Kem Kem beds. Don't tumble.",
+   "guide": {
+    "avoid": [
+     "No tumbling, sanding or rotary work on a vertebra you hope is dinosaur: it would destroy the features that identify it.",
+     "Avoid Elmer's Glue-All, 5-minute epoxy, Duco cement and shellac; museums list them as not recommended for fossils."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Fossil bone is the most fragile thing in your collection. Keep it in a padded box at steady room temperature and humidity.",
+     "Fill or stabilize cracks with Paraloid B-72: thin (2–10% in acetone or ethanol) to soak in and strengthen, thicker (20–30%) as a glue.",
+     "Keep the photos and notes about the pocket on each side; if you ever want an expert ID, The Fossil Forum's ID section is very good at vertebrae."
+    ],
+    "cleaning": [
+     "Dry-brush with a soft paintbrush first.",
+     "If needed, dampen a soft toothbrush and work small areas; don't soak fossil bone, and dry it right away.",
+     "Keep it away from vinegar: it can attack the matrix and weaken cracks."
+    ],
+    "dontTumbleWith": [
+     "Anything"
+    ],
+    "rotary": {
+     "bits": [],
+     "steps": [
+      "Don't use the rotary tool on this vertebra. If you'd like to polish fossil bone, buy a cheap loose gembone fragment; the gembone videos below show how.",
+      "If you want rotary-tool practice, use loose fossil fragments, petrified wood or jasper instead."
+     ],
+     "verdict": "No"
+    },
+    "similar": [
+     {
+      "q": "Kem Kem dinosaur vertebra centrum fossil",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Kem+Kem+dinosaur+vertebra+centrum+fossil"
+     },
+     {
+      "q": "Kem Kem dinosaur vertebra centrum fossil",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=Kem+Kem+dinosaur+vertebra+centrum+fossil"
+     }
+    ],
+    "sources": [
+     {
+      "t": "AMNH: adhesives and consolidants for fossils",
+      "u": "https://www.amnh.org/research/paleontology/vertebrate/fossil-preparation/revealing/adhesives-consolidants"
+     },
+     {
+      "t": "Coon Creek Science Center: fossil cleaning and preparation",
+      "u": "https://investiture.utm.edu/offices-and-services/coon-creek-science-center/fossil-cleaning-and-preparation.php"
+     }
+    ],
+    "tumbleNote": "",
+    "tumbleVerdict": "Never tumble",
+    "tumbleWith": [],
+    "updated": "2026-12-20",
+    "videos": [
+     {
+      "n": "Stabilizing fragile fossil bone.",
+      "t": "How to stabilize dinosaur gembone",
+      "u": "https://www.youtube.com/watch?v=CIw4x7Rh2tQ"
+     },
+     {
+      "n": "Only for loose bone fragments, never a whole identified bone.",
+      "t": "How to window and face polish dinosaur gembone with a Dremel",
+      "u": "https://www.youtube.com/watch?v=FyzIOebn7kE"
+     },
+     {
+      "n": "Easy cleaning of fossils like teeth and shells.",
+      "t": "How to clean your fossils (Charleston Fossil Adventures)",
+      "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
+     }
+    ]
+   },
+   "photos": [
+    "photos/f00f59823fa24e828477bdb5f47969a3.jpg",
+    "photos/2f75c978967380aa7d13e5cf0a3f0072.jpg",
+    "photos/367ff33b2ba32bb44d8a2d401bef7872.jpg",
+    "photos/2a063802061bb8e6b04e15e3d6787c88.jpg",
+    "photos/ee3b74ad490b943b6e0366f596ef2d7c.jpg"
+   ]
+  },
+  {
+   "id": "fossil-bone-fragment",
+   "name": "Worn shark tooth, root side (likely megalodon)",
+   "type": "Fossil",
+   "count": 1,
+   "stage": "Raw",
+   "color": "Glossy black with a tan band",
+   "where": "Salted mine (gem-mining bucket)",
+   "notes": "Second look: the tan V-shaped band matches a shark tooth's bourlette, the gray glossy patches at the top corners look like enamel, and the small pores are typical of a shark tooth root. The blade is mostly worn or broken off. About 2.5 in. wide. Don't tumble.",
+   "guide": {
+    "avoid": [
+     "Don't polish, sand or grind the enamel: collectors say that lowers a tooth's value.",
+     "No tumbling, ever.",
+     "Avoid household glues like Elmer's or 5-minute epoxy for repairs; museums list these as not recommended."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Well-fossilized teeth are stable once clean and dry; no ongoing treatment needed.",
+     "If the root is flaking or cracked, a thin coat of Paraloid B-72 (2–5% in acetone) is what museums use, and it can be removed later with acetone.",
+     "Display on a stand or in a padded box so the tip and edges don't chip. Keep a little label with it saying where it came from."
+    ],
+    "cleaning": [
+     "Start dry: brush off loose grit with a soft brush.",
+     "Then rinse and scrub gently with a soft toothbrush, warm water and a drop of mild dish soap. Most fully fossilized teeth need nothing more.",
+     "Pat dry and let it air-dry fully before storing.",
+     "If you ever try vinegar for crusty deposits, test it first on a broken scrap tooth, never your best one."
+    ],
+    "dontTumbleWith": [
+     "Anything"
+    ],
+    "rotary": {
+     "bits": [
+      "Fine diamond ball burr (about 400 grit)",
+      "Rubber/silicone polishing bit"
+     ],
+     "steps": [
+      "Since the blade is mostly worn away, this piece has less collector value, so it's the one tooth where light work is reasonable.",
+      "If you only want to smooth a sharp broken edge: use a fine diamond burr or a rubber polishing bit, slow speed, kept wet, and touch only the broken edge.",
+      "Leave the tan band (bourlette), enamel patches and root pores alone: they're what identify it."
+     ],
+     "verdict": "Careful"
+    },
+    "similar": [
+     {
+      "q": "worn megalodon tooth root bourlette",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=worn+megalodon+tooth+root+bourlette"
+     },
+     {
+      "q": "worn megalodon tooth root bourlette",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=worn+megalodon+tooth+root+bourlette"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Toothhound: cleaning and preserving fossil shark teeth",
+      "u": "https://shark-tooth-app.vercel.app/learn/cleaning-and-preserving-finds"
+     },
+     {
+      "t": "Buried Treasure Fossils: caring for a fossil collection",
+      "u": "https://www.buriedtreasurefossils.com/blog/post/a-guide-to-taking-proper-care-of-your-fossil-collection"
+     },
+     {
+      "t": "Rock Seeker: polishing rocks with a Dremel",
+      "u": "https://rockseeker.com/?p=6450"
+     }
+    ],
+    "tumbleNote": "",
+    "tumbleVerdict": "Never tumble",
+    "tumbleWith": [],
+    "updated": "2026-12-20",
+    "videos": [
+     {
+      "n": "Gentle hand cleaning of fossil teeth.",
+      "t": "How to clean shark teeth by hand",
+      "u": "https://www.youtube.com/watch?v=4roOW-Nq4A4"
+     },
+     {
+      "n": "Easy cleaning of fossils like teeth and shells.",
+      "t": "How to clean your fossils (Charleston Fossil Adventures)",
+      "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
+     }
+    ]
+   },
+   "photos": [
+    "photos/e8065b5f1e1dab5d85340cd74009930a.jpg"
+   ]
+  },
+  {
+   "id": "fossil-coral",
+   "name": "Fossil coral (colonial)",
+   "type": "Fossil",
+   "count": 6,
+   "stage": "Raw",
+   "color": "Tan and buff",
+   "where": "Salted mine (gem-mining bucket)",
+   "notes": "Honeycomb-like pattern, Favosites or Hexagonaria type (Hexagonaria polished is a Petoskey stone). Count from the photo. Soft (3-4), so hand-sand and polish rather than tumble with harder rocks.",
+   "guide": {
+    "avoid": [
+     "Don't tumble with your quartz-group stones; they'd grind it down."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Soft (about 3–4), so store away from harder stones that would scratch it.",
+     "Polished coral shows its pattern best wet; a polished face keeps that look."
+    ],
+    "cleaning": [
+     "Soap, warm water and a soft toothbrush.",
+     "No vinegar: the coral is calcite (Petoskey-type stones are dissolved by acid)."
+    ],
+    "dontTumbleWith": [
+     "Petrified wood (your other pieces)",
+     "Quartz",
+     "Rose quartz",
+     "Jasper (polychrome, orbicular/leopard skin)",
+     "Tiger's eye",
+     "Blue quartz",
+     "Agate"
+    ],
+    "rotary": {
+     "bits": [
+      "Sanding drums or discs, 220 to 1000+ grit",
+      "Silicon carbide or rubber polishing bits (fine)",
+      "Felt polishing wheel with polishing compound"
+     ],
+     "steps": [
+      "This is a good rotary piece: polish one face to show the honeycomb.",
+      "Keep it wet and use low speed; soft stone cuts fast, so skip coarse diamond bits.",
+      "Work up through sanding discs or drums (about 220, then 400, 600, 1000+).",
+      "Finish with a felt wheel and polish until it shines dry."
+     ],
+     "verdict": "Yes"
+    },
+    "similar": [
+     {
+      "q": "Favosites fossil coral polished",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Favosites+fossil+coral+polished"
+     },
+     {
+      "q": "Favosites fossil coral polished",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=Favosites+fossil+coral+polished"
+     }
+    ],
+    "sources": [
+     {
+      "t": "The Fossil Forum: calcite fossils react to acids",
+      "u": "https://thefossilforum.com/topic/142391-tips-for-effective-safe-cleaning-of-echinoids-lovenia-woodsii"
+     },
+     {
+      "t": "Rock Seeker: polishing rocks with a Dremel",
+      "u": "https://rockseeker.com/?p=6450"
+     }
+    ],
+    "tumbleNote": "Use plastic pellets as cushioning and short runs.",
+    "tumbleVerdict": "Only with other soft stones",
+    "tumbleWith": [
+     "Green fluorite",
+     "Calcite",
+     "Other fossil coral (Petoskey/Charlevoix stones)"
+    ],
+    "updated": "2026-12-20",
+    "videos": [
+     {
+      "n": "Wet/dry sandpaper method for soft fossil coral.",
+      "t": "Hand polishing a Petoskey stone (fossil coral)",
+      "u": "https://www.youtube.com/watch?v=8HAzlmtV_I8"
+     },
+     {
+      "n": "Rotary-tool version for fossil coral.",
+      "t": "Dremel polishing a Petoskey stone",
+      "u": "https://www.youtube.com/watch?v=eCIbwiRsHis"
+     },
+     {
+      "n": "Walks through which rotary bits she uses on rocks and why.",
+      "t": "Dremel bits for lapidary (KerstenSafford Art)",
+      "u": "https://www.youtube.com/watch?v=Xn75qfFnIxk"
+     }
+    ]
+   },
+   "photos": [
+    "photos/24424b4ac4fd81cb1862f501af29e4c5.jpg"
+   ]
+  },
+  {
+   "id": "fossil-crab",
+   "name": "Fossil crab shell (possible)",
+   "type": "Fossil",
+   "count": 1,
+   "stage": "Raw",
+   "color": "Brown and tan",
+   "where": "Salted mine (gem-mining bucket)",
+   "notes": "Oval, granular top with a beaded edge, about 1.5 in. Medium-low confidence: could also be a trilobite head or echinoid. A photo of the underside would help.",
+   "guide": {
+    "avoid": [
+     "No acid: crab, trilobite and sea urchin fossils are all mostly calcite.",
+     "No tumbling or sanding until it's identified."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Store in a padded box; thin shells crack when knocked around in a drawer.",
+     "Glue or stabilize cracks with Paraloid B-72 (reversible with acetone).",
+     "A photo of the underside would settle crab vs. trilobite head vs. sea urchin."
+    ],
+    "cleaning": [
+     "Dry-brush first, then a soft toothbrush with plain water and a drop of dish soap.",
+     "Wash over a bucket, not the sink: fossil clay can set up in drainpipes.",
+     "Pick out packed dirt with a wooden toothpick; metal picks scratch shell.",
+     "Skip vinegar: fossil shells are calcium carbonate and acid eats them along with the dirt."
+    ],
+    "dontTumbleWith": [
+     "Anything"
+    ],
+    "rotary": {
+     "bits": [],
+     "steps": [
+      "Hold off on any rotary work until it's identified.",
+      "If you want rotary-tool practice, use loose fossil fragments, petrified wood or jasper instead."
+     ],
+     "verdict": "No"
+    },
+    "similar": [
+     {
+      "q": "fossil crab carapace",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=fossil+crab+carapace"
+     },
+     {
+      "q": "fossil crab carapace",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=fossil+crab+carapace"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Coon Creek Science Center: fossil cleaning and preparation",
+      "u": "https://investiture.utm.edu/offices-and-services/coon-creek-science-center/fossil-cleaning-and-preparation.php"
+     },
+     {
+      "t": "The Fossil Forum: calcite fossils react to acids",
+      "u": "https://thefossilforum.com/topic/142391-tips-for-effective-safe-cleaning-of-echinoids-lovenia-woodsii"
+     }
+    ],
+    "tumbleNote": "",
+    "tumbleVerdict": "Never tumble",
+    "tumbleWith": [],
+    "updated": "2026-12-20",
+    "videos": [
+     {
+      "n": "Easy cleaning of fossils like teeth and shells.",
+      "t": "How to clean your fossils (Charleston Fossil Adventures)",
+      "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
+     }
+    ]
+   },
+   "photos": [
+    "photos/4af3442fd910201921f91ba5e0ef2ff4.jpg"
+   ]
+  },
+  {
+   "id": "fossil-gastropod",
+   "name": "Fossil sea snail (gastropod)",
+   "type": "Fossil",
+   "count": 1,
+   "stage": "Raw",
+   "color": "Cream white",
+   "where": "Salted mine (gem-mining bucket)",
+   "notes": "Cone-shaped shell with a knobby spire, about 2.5 in. Likely a volute or cone-type snail. Has a broken hole in the body whorl. Fragile, don't tumble.",
+   "guide": {
+    "avoid": [
+     "No vinegar or other acids.",
+     "Don't tumble; the broken body whorl would collapse."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Store in a padded box; thin shells crack when knocked around in a drawer.",
+     "Glue or stabilize cracks with Paraloid B-72 (reversible with acetone)."
+    ],
+    "cleaning": [
+     "Dry-brush first, then a soft toothbrush with plain water and a drop of dish soap.",
+     "Wash over a bucket, not the sink: fossil clay can set up in drainpipes.",
+     "Pick out packed dirt with a wooden toothpick; metal picks scratch shell.",
+     "Skip vinegar: fossil shells are calcium carbonate and acid eats them along with the dirt."
+    ],
+    "dontTumbleWith": [
+     "Anything"
+    ],
+    "rotary": {
+     "bits": [],
+     "steps": [
+      "Don't put a rotary tool on the shell. If you ever want to remove hard rock stuck inside the broken opening, that's air-scribe work, not a Dremel.",
+      "If you want rotary-tool practice, use loose fossil fragments, petrified wood or jasper instead."
+     ],
+     "verdict": "No"
+    },
+    "similar": [
+     {
+      "q": "fossil volute gastropod shell",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=fossil+volute+gastropod+shell"
+     },
+     {
+      "q": "fossil volute gastropod shell",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=fossil+volute+gastropod+shell"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Coon Creek Science Center: fossil cleaning and preparation",
+      "u": "https://investiture.utm.edu/offices-and-services/coon-creek-science-center/fossil-cleaning-and-preparation.php"
+     },
+     {
+      "t": "The Fossil Forum: calcite fossils react to acids",
+      "u": "https://thefossilforum.com/topic/142391-tips-for-effective-safe-cleaning-of-echinoids-lovenia-woodsii"
+     },
+     {
+      "t": "AMNH: adhesives and consolidants for fossils",
+      "u": "https://www.amnh.org/research/paleontology/vertebrate/fossil-preparation/revealing/adhesives-consolidants"
+     }
+    ],
+    "tumbleNote": "",
+    "tumbleVerdict": "Never tumble",
+    "tumbleWith": [],
+    "updated": "2026-12-20",
+    "videos": [
+     {
+      "n": "Easy cleaning of fossils like teeth and shells.",
+      "t": "How to clean your fossils (Charleston Fossil Adventures)",
+      "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
+     }
+    ]
+   },
+   "photos": [
+    "photos/af6fccf233812c49e7ef4dacb4745f53.jpg"
+   ]
+  },
+  {
+   "id": "megalodon-tooth",
+   "name": "Megalodon shark tooth",
+   "type": "Fossil",
+   "count": 1,
+   "stage": "Raw",
+   "color": "Gray-tan blade, dark brown root",
+   "where": "Salted mine (gem-mining bucket)",
+   "notes": "Serrated edges, thick root and dark chevron band (bourlette) typical of Otodus megalodon. Partial: tip and part of the root look broken. Over 3 in. Never tumble.",
+   "guide": {
+    "avoid": [
+     "Don't polish, sand or grind the enamel: collectors say that lowers a tooth's value.",
+     "No tumbling, ever.",
+     "Avoid household glues like Elmer's or 5-minute epoxy for repairs; museums list these as not recommended."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Well-fossilized teeth are stable once clean and dry; no ongoing treatment needed.",
+     "If the root is flaking or cracked, a thin coat of Paraloid B-72 (2–5% in acetone) is what museums use, and it can be removed later with acetone.",
+     "Display on a stand or in a padded box so the tip and edges don't chip. Keep a little label with it saying where it came from."
+    ],
+    "cleaning": [
+     "Start dry: brush off loose grit with a soft brush.",
+     "Then rinse and scrub gently with a soft toothbrush, warm water and a drop of mild dish soap. Most fully fossilized teeth need nothing more.",
+     "Pat dry and let it air-dry fully before storing.",
+     "If you ever try vinegar for crusty deposits, test it first on a broken scrap tooth, never your best one."
+    ],
+    "dontTumbleWith": [
+     "Anything: teeth chip and lose serrations in a tumbler"
+    ],
+    "rotary": {
+     "bits": [],
+     "steps": [
+      "Leave this one alone with the rotary tool. A megalodon tooth with serrations is worth more natural; grinding the broken tip or root would hurt it.",
+      "If you want rotary-tool practice, use loose fossil fragments, petrified wood or jasper instead."
+     ],
+     "verdict": "No"
+    },
+    "similar": [
+     {
+      "q": "megalodon tooth fossil",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=megalodon+tooth+fossil"
+     },
+     {
+      "q": "megalodon tooth fossil",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=megalodon+tooth+fossil"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Toothhound: cleaning and preserving fossil shark teeth",
+      "u": "https://shark-tooth-app.vercel.app/learn/cleaning-and-preserving-finds"
+     },
+     {
+      "t": "Buried Treasure Fossils: caring for a fossil collection",
+      "u": "https://www.buriedtreasurefossils.com/blog/post/a-guide-to-taking-proper-care-of-your-fossil-collection"
+     },
+     {
+      "t": "The Fossil Forum: best method to clean megalodon teeth",
+      "u": "https://thefossilforum.com/topic/30494-best-method-to-clean-megalodon-teeth"
+     },
+     {
+      "t": "AMNH: adhesives and consolidants for fossils",
+      "u": "https://www.amnh.org/research/paleontology/vertebrate/fossil-preparation/revealing/adhesives-consolidants"
+     }
+    ],
+    "tumbleNote": "",
+    "tumbleVerdict": "Never tumble",
+    "tumbleWith": [],
+    "updated": "2026-12-20",
+    "videos": [
+     {
+      "n": "Gentle hand cleaning of fossil teeth.",
+      "t": "How to clean shark teeth by hand",
+      "u": "https://www.youtube.com/watch?v=4roOW-Nq4A4"
+     },
+     {
+      "n": "Easy cleaning of fossils like teeth and shells.",
+      "t": "How to clean your fossils (Charleston Fossil Adventures)",
+      "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
+     },
+     {
+      "n": "Watch for ideas, but heavy restoration lowers a tooth's value.",
+      "t": "Restoring ancient shark teeth",
+      "u": "https://www.youtube.com/watch?v=Umn79pzn4YQ"
+     }
+    ]
+   },
+   "photos": [
+    "photos/5a3e20d29b80d5752267359516a4e24c.jpg"
+   ]
+  },
+  {
+   "id": "peacock-ore",
+   "name": "Peacock ore (chalcopyrite)",
+   "type": "Mineral / crystal",
+   "count": 2,
+   "stage": "Raw",
+   "color": "Iridescent blue, purple and gold",
+   "where": "Salted mine (gem-mining bucket)",
+   "notes": "Colors are a thin tarnish, often acid-boosted. Don't tumble or scrub; it'll lose the color.",
+   "guide": {
+    "avoid": [
+     "Don't scrub, tumble or polish; the color layer is very thin and comes right off."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "The colors are a thin tarnish; most 'peacock ore' sold is chalcopyrite treated with acid to make them bright.",
+     "Display away from damp; handle by the edges."
+    ],
+    "cleaning": [
+     "Dust only: a soft brush or a camera air bulb.",
+     "No acid, ultrasonic cleaner or steam."
+    ],
+    "dontTumbleWith": [
+     "Anything: tumbling strips the color"
+    ],
+    "rotary": {
+     "bits": [],
+     "steps": [
+      "Any grinding removes the colored layer."
+     ],
+     "verdict": "No"
+    },
+    "similar": [
+     {
+      "q": "bornite peacock ore",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=bornite+peacock+ore"
+     },
+     {
+      "q": "bornite peacock ore",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=bornite+peacock+ore"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Earth Wonders: bornite collector's guide (cleaning)",
+      "u": "https://earthwonders.com/wiki/bornite"
+     },
+     {
+      "t": "Geology.com: bornite and 'peacock ore'",
+      "u": "https://geology.com/minerals/bornite.shtml"
+     },
+     {
+      "t": "Rock Tumbling Hobby forum: peacock ore",
+      "u": "https://forum.rocktumblinghobby.com/thread/99865/peacock-ore-bornite"
+     }
+    ],
+    "tumbleNote": "",
+    "tumbleVerdict": "Never tumble",
+    "tumbleWith": [],
+    "updated": "2026-12-20",
+    "videos": []
+   },
+   "photos": [
+    "photos/21c4c0c62aa64a041e7e2637eca602fd.jpg"
+   ]
+  },
+  {
+   "id": "petrified-wood",
+   "name": "Petrified wood",
+   "type": "Fossil",
+   "count": 14,
+   "stage": "Raw",
+   "color": "Tan, cream, orange and black banded",
+   "where": "Salted mine (gem-mining bucket)",
+   "notes": "Count is from the photo; some pieces are hidden, so please check. Tumbles great (hardness about 7).",
+   "guide": {
+    "avoid": [
+     "Wear a mask: dust from petrified wood is silica, so always grind wet."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Very durable (hardness about 7). Fine on open display; rinse with water."
+    ],
+    "cleaning": [
+     "Water, dish soap and a stiff nylon brush.",
+     "Rust stains can come off with oxalic acid (used on quartz), but test a small piece first."
+    ],
+    "dontTumbleWith": [
+     "Fossils (teeth, bone, shells, trilobite, coral)",
+     "Pyrite",
+     "Peacock ore",
+     "Green fluorite",
+     "Arrowhead"
+    ],
+    "rotary": {
+     "bits": [
+      "Diamond burrs, 80–150 grit (shaping)",
+      "Diamond cutoff wheel (trimming)",
+      "Sanding drums/discs to 1000+ grit",
+      "Rubber diamond polishing bits",
+      "Felt wheel + cerium oxide"
+     ],
+     "steps": [
+      "Great rotary stone: it's quartz, so it takes a glassy polish.",
+      "Shape with diamond burrs, light pressure, kept wet with a drip or dunk; pressing hard burns diamond bits out.",
+      "Smooth with finer diamond bits or sanding drums/discs up to about 1000 grit.",
+      "Pre-polish with rubber diamond polishing bits, then a felt wheel with cerium oxide."
+     ],
+     "verdict": "Yes"
+    },
+    "similar": [
+     {
+      "q": "polished petrified wood",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=polished+petrified+wood"
+     },
+     {
+      "q": "polished petrified wood",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=polished+petrified+wood"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Rock Seeker: polishing rocks with a Dremel",
+      "u": "https://rockseeker.com/?p=6450"
+     },
+     {
+      "t": "Rockhounding.org: using a Dremel to cut and polish rocks",
+      "u": "https://rockhounding.org/rockhounding-articles/how-to-use-a-dremel-tool-to-cut-and-polish-rocks"
+     },
+     {
+      "t": "Utah Geological Survey: preparing specimens",
+      "u": "https://geology.utah.gov/map-pub/survey-notes/glad-you-asked/field-vs-museum-specimen/"
+     }
+    ],
+    "tumbleNote": "",
+    "tumbleVerdict": "Tumbles great",
+    "tumbleWith": [
+     "Quartz",
+     "Rose quartz",
+     "Jasper (polychrome, orbicular/leopard skin)",
+     "Tiger's eye",
+     "Blue quartz",
+     "Agate"
+    ],
+    "updated": "2026-12-20",
+    "videos": [
+     {
+      "n": "Shaping petrified wood with different bits on a flex shaft.",
+      "t": "Carving petrified wood with a Dremel",
+      "u": "https://www.youtube.com/watch?v=zu-8xKYSWr0"
+     },
+     {
+      "n": "Grinding and polishing two pieces of petrified wood.",
+      "t": "How to polish petrified wood",
+      "u": "https://www.youtube.com/watch?v=7KAQpXy5liE"
+     },
+     {
+      "n": "Full shaping-to-polish run, with time and cost.",
+      "t": "How to polish rocks with a Dremel, step by step",
+      "u": "https://www.youtube.com/watch?v=kW6uyURbRYU"
+     },
+     {
+      "n": "Diamond bits to shape, then polishing on a hard quartz-family stone.",
+      "t": "Dremel rock polishing: moss agate",
+      "u": "https://www.youtube.com/watch?v=wpFCKmvfddA"
+     }
+    ]
+   },
+   "photos": [
+    "photos/6f9856e9e85210493181cf0b26b301dd.jpg"
+   ]
+  },
+  {
+   "id": "projectile-point",
+   "name": "Projectile point (arrowhead)",
+   "type": "Rock",
+   "count": 1,
+   "stage": "Raw",
+   "color": "Brown",
+   "where": "Salted mine (gem-mining bucket)",
+   "notes": "Chipped stone point, likely chert or flint, about 2.5 in. Points in mining buckets are usually modern hand-made replicas, not ancient artifacts. Don't tumble or sand it either way.",
+   "guide": {
+    "avoid": [
+     "No tumbling, sanding or polishing; it erases the flake scars that make it a point."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Points in mining buckets are usually modern hand-made replicas. Either way, keep it as is with a label."
+    ],
+    "cleaning": [
+     "Rinse with water and a soft brush only."
+    ],
+    "dontTumbleWith": [
+     "Anything"
+    ],
+    "rotary": {
+     "bits": [],
+     "steps": [
+      "Leave the knapped surface untouched."
+     ],
+     "verdict": "No"
+    },
+    "similar": [
+     {
+      "q": "chert projectile point arrowhead",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=chert+projectile+point+arrowhead"
+     },
+     {
+      "q": "chert projectile point arrowhead",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=chert+projectile+point+arrowhead"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Coon Creek Science Center: fossil cleaning and preparation",
+      "u": "https://investiture.utm.edu/offices-and-services/coon-creek-science-center/fossil-cleaning-and-preparation.php"
+     }
+    ],
+    "tumbleNote": "",
+    "tumbleVerdict": "Never tumble",
+    "tumbleWith": [],
+    "updated": "2026-12-20",
+    "videos": []
+   },
+   "photos": [
+    "photos/bd91448a6a6a43ec649bcae75fd677ba.jpg"
+   ]
+  },
+  {
+   "id": "pyrite",
+   "name": "Pyrite",
+   "type": "Mineral / crystal",
+   "count": 15,
+   "stage": "Raw",
+   "color": "Brassy gold",
+   "where": "Salted mine (gem-mining bucket)",
+   "notes": "Count from the photo; a few more may be at the left edge. Keep dry to avoid pyrite rot. Brittle, so don't tumble with other stones.",
+   "guide": {
+    "avoid": [
+     "Don't soak in water.",
+     "Coatings alone don't stop pyrite rot, because they let air and moisture through."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Keep it dry. Pyrite decay is triggered when relative humidity goes over 60%.",
+     "Store in a closed box or bag with a silica gel pack, away from damp basements and bathrooms.",
+     "Watch for a white or yellow powder, a sulfur smell or stained labels; that's pyrite rot. Isolate that piece somewhere very dry."
+    ],
+    "cleaning": [
+     "Dry brush first.",
+     "If it needs more, use 99% rubbing alcohol instead of water; collectors report pyrite falling apart after water washes."
+    ],
+    "dontTumbleWith": [
+     "Everything else: it's brittle and heavy and will chip itself and others"
+    ],
+    "rotary": {
+     "bits": [],
+     "steps": [
+      "Pyrite is brittle and crumbles under a burr; enjoy it as raw cubes and clusters."
+     ],
+     "verdict": "No"
+    },
+    "similar": [
+     {
+      "q": "pyrite cubes specimen",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=pyrite+cubes+specimen"
+     },
+     {
+      "q": "pyrite cubes specimen",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=pyrite+cubes+specimen"
+     }
+    ],
+    "sources": [
+     {
+      "t": "National Park Service: storage concerns for geological collections (pyrite decay)",
+      "u": "https://www.nps.gov/subjects/museums/upload/11-02_508.pdf"
+     },
+     {
+      "t": "Palaeontologia Electronica: review of pyrite disease",
+      "u": "https://palaeo-electronica.org/content/2020/3159-pyrite-disease"
+     },
+     {
+      "t": "Mineral Forum: cleaning pyrite without water",
+      "u": "https://www.mineral-forum.com/message-board/viewtopic.php?p=31879"
+     }
+    ],
+    "tumbleNote": "",
+    "tumbleVerdict": "Don't tumble with other stones",
+    "tumbleWith": [],
+    "updated": "2026-12-20",
+    "videos": [
+     {
+      "n": "Easy cleaning of fossils like teeth and shells.",
+      "t": "How to clean your fossils (Charleston Fossil Adventures)",
+      "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
+     }
+    ]
+   },
+   "photos": [
+    "photos/1f8c0385e0363dd54937a3f7f927b3e9.jpg"
+   ]
+  },
+  {
+   "id": "small-serrated-tooth",
+   "name": "Small serrated shark tooth",
+   "type": "Fossil",
+   "count": 1,
+   "stage": "Raw",
+   "color": "Tan-orange",
+   "where": "Salted mine (gem-mining bucket)",
+   "notes": "About 3/4 in. wide with fine serrations. Possibly a crow shark (Squalicorax) or a juvenile megalodon. Where it was found would help narrow it down.",
+   "guide": {
+    "avoid": [
+     "Don't polish, sand or grind the enamel: collectors say that lowers a tooth's value.",
+     "No tumbling, ever.",
+     "Avoid household glues like Elmer's or 5-minute epoxy for repairs; museums list these as not recommended."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Well-fossilized teeth are stable once clean and dry; no ongoing treatment needed.",
+     "If the root is flaking or cracked, a thin coat of Paraloid B-72 (2–5% in acetone) is what museums use, and it can be removed later with acetone.",
+     "Display on a stand or in a padded box so the tip and edges don't chip. Keep a little label with it saying where it came from."
+    ],
+    "cleaning": [
+     "Start dry: brush off loose grit with a soft brush.",
+     "Then rinse and scrub gently with a soft toothbrush, warm water and a drop of mild dish soap. Most fully fossilized teeth need nothing more.",
+     "Pat dry and let it air-dry fully before storing.",
+     "If you ever try vinegar for crusty deposits, test it first on a broken scrap tooth, never your best one."
+    ],
+    "dontTumbleWith": [
+     "Anything"
+    ],
+    "rotary": {
+     "bits": [],
+     "steps": [
+      "Too small and too valuable as an ID specimen; a rotary tool would erase the serrations that tell you what shark it came from.",
+      "If you want rotary-tool practice, use loose fossil fragments, petrified wood or jasper instead."
+     ],
+     "verdict": "No"
+    },
+    "similar": [
+     {
+      "q": "Squalicorax crow shark tooth fossil",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Squalicorax+crow+shark+tooth+fossil"
+     },
+     {
+      "q": "Squalicorax crow shark tooth fossil",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=Squalicorax+crow+shark+tooth+fossil"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Toothhound: cleaning and preserving fossil shark teeth",
+      "u": "https://shark-tooth-app.vercel.app/learn/cleaning-and-preserving-finds"
+     },
+     {
+      "t": "Buried Treasure Fossils: caring for a fossil collection",
+      "u": "https://www.buriedtreasurefossils.com/blog/post/a-guide-to-taking-proper-care-of-your-fossil-collection"
+     },
+     {
+      "t": "The Fossil Forum: best method to clean megalodon teeth",
+      "u": "https://thefossilforum.com/topic/30494-best-method-to-clean-megalodon-teeth"
+     }
+    ],
+    "tumbleNote": "",
+    "tumbleVerdict": "Never tumble",
+    "tumbleWith": [],
+    "updated": "2026-12-20",
+    "videos": [
+     {
+      "n": "Gentle hand cleaning of fossil teeth.",
+      "t": "How to clean shark teeth by hand",
+      "u": "https://www.youtube.com/watch?v=4roOW-Nq4A4"
+     },
+     {
+      "n": "Easy cleaning of fossils like teeth and shells.",
+      "t": "How to clean your fossils (Charleston Fossil Adventures)",
+      "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
+     }
+    ]
+   },
+   "photos": [
+    "photos/47a8fb27d5de2a19ca5e95d64ebfbbd9.jpg"
+   ]
+  },
+  {
+   "id": "trilobite-1",
+   "name": "Trilobite",
+   "type": "Fossil",
+   "count": 3,
+   "stage": "Raw",
+   "color": "Tan to dark brown",
+   "where": "Salted mine (gem-mining bucket)",
+   "notes": "3 pieces: one nearly complete body (Calymenid type, like Flexicalymene), two partials. Don't tumble fossils.",
+   "guide": {
+    "avoid": [
+     "No tumbling, sanding or acid."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Store each piece in its own padded spot; trilobite shells are thin and the head often separates.",
+     "Glue any loose bits back with Paraloid B-72 (reversible)."
+    ],
+    "cleaning": [
+     "Dry soft brush first.",
+     "Water and a soft toothbrush are fine if the rock around it is hard; stop if the rock softens or crumbles.",
+     "No vinegar or acid: the shell is calcite and dissolves."
+    ],
+    "dontTumbleWith": [
+     "Anything"
+    ],
+    "rotary": {
+     "bits": [
+      "Diamond cutoff wheel (to trim the base)",
+      "Coarse diamond cylinder burr"
+     ],
+     "steps": [
+      "Never touch the shell itself with a rotary tool.",
+      "You can trim away extra rock well away from the fossil, for example squaring up the base, with a diamond cutoff wheel or coarse diamond burr, kept wet.",
+      "Uncovering the shell itself is done by pros with an air scribe or air abrasion (see the videos)."
+     ],
+     "verdict": "Careful"
+    },
+    "similar": [
+     {
+      "q": "Flexicalymene trilobite fossil",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Flexicalymene+trilobite+fossil"
+     },
+     {
+      "q": "Flexicalymene trilobite fossil",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=Flexicalymene+trilobite+fossil"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Coon Creek Science Center: fossil cleaning and preparation",
+      "u": "https://investiture.utm.edu/offices-and-services/coon-creek-science-center/fossil-cleaning-and-preparation.php"
+     },
+     {
+      "t": "The Fossil Forum: calcite fossils react to acids",
+      "u": "https://thefossilforum.com/topic/142391-tips-for-effective-safe-cleaning-of-echinoids-lovenia-woodsii"
+     },
+     {
+      "t": "Utah Geological Survey: preparing specimens",
+      "u": "https://geology.utah.gov/map-pub/survey-notes/glad-you-asked/field-vs-museum-specimen/"
+     }
+    ],
+    "tumbleNote": "",
+    "tumbleVerdict": "Never tumble",
+    "tumbleWith": [],
+    "updated": "2026-12-20",
+    "videos": [
+     {
+      "n": "Same family as yours: how pros uncover the shell.",
+      "t": "Preparing a Calymene trilobite with air abrasion",
+      "u": "https://www.youtube.com/watch?v=xVaA2bjXJD8"
+     },
+     {
+      "n": "The tool most people use to prep trilobites.",
+      "t": "How to use an air scribe (ZOIC PalaeoTech)",
+      "u": "https://www.youtube.com/watch?v=QehahLzIgak"
+     }
+    ]
+   },
+   "photos": [
+    "photos/2317a394ddcf1b6d11d224c2e99a2441.jpg"
+   ]
+  },
+  {
+   "id": "unknown-ribbed",
+   "name": "Unidentified ribbed piece",
+   "type": "Rock",
+   "count": 1,
+   "stage": "Raw",
+   "color": "Brown, tan, pale green speckles",
+   "where": "Salted mine (gem-mining bucket)",
+   "notes": "Has diagonal ridges, so it may be a worn fossil (shell or bone). Low confidence. Try a photo of the other side and an edge.",
+   "guide": {
+    "avoid": [
+     "No acid, tumbling or rotary work yet: if it's a fossil, that would wipe out the ridges."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Hold off on any work until it's identified; photos of the other side and an edge would help."
+    ],
+    "cleaning": [
+     "Water and a soft toothbrush only."
+    ],
+    "dontTumbleWith": [
+     "Anything until identified"
+    ],
+    "rotary": {
+     "bits": [],
+     "steps": [
+      "Wait for an ID first."
+     ],
+     "verdict": "No"
+    },
+    "similar": [
+     {
+      "q": "ribbed fossil shell fragment",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=ribbed+fossil+shell+fragment"
+     },
+     {
+      "q": "ribbed fossil shell fragment",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=ribbed+fossil+shell+fragment"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Coon Creek Science Center: fossil cleaning and preparation",
+      "u": "https://investiture.utm.edu/offices-and-services/coon-creek-science-center/fossil-cleaning-and-preparation.php"
+     }
+    ],
+    "tumbleNote": "",
+    "tumbleVerdict": "Wait for an ID",
+    "tumbleWith": [],
+    "updated": "2026-12-20",
+    "videos": [
+     {
+      "n": "Easy cleaning of fossils like teeth and shells.",
+      "t": "How to clean your fossils (Charleston Fossil Adventures)",
+      "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
+     }
+    ]
+   },
+   "photos": [
+    "photos/51e93945d1203d3b9d3406b45d3924ab.jpg"
+   ]
+  }
+ ]
+}

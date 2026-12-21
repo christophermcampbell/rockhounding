@@ -1,0 +1,11 @@
+[Unit]
+Description=Rock and fossil showcase (local web server)
+After=network-online.target
+
+[Service]
+User=pi
+ExecStart=/usr/bin/python3 -m http.server 8080 --bind 127.0.0.1 --directory /home/pi/rock-showcase
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
