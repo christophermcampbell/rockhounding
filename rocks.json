@@ -2,6 +2,157 @@
  "generated": "December 20, 2026",
  "rocks": [
   {
+   "id": "39d3c231-a549-4022-ace9-03fe0bbf7cf8",
+   "name": "Light-colored quartz (lavender amethyst) cluster",
+   "type": "Mineral / crystal",
+   "count": 1,
+   "stage": "Raw",
+   "color": "Pale lilac to purple crystals with cream, off-white calcite crystals",
+   "where": "Salted mine (gem-mining bucket)",
+   "date": "2026-12-20",
+   "notes": "Had a blast finding this one.",
+   "guide": {
+    "avoid": [
+     "Hot water, steam cleaners and heat drying.",
+     "Strong chemicals like bleach, ammonia, vinegar and acids. Vinegar and acids can also eat calcite that often sits on the matrix.",
+     "Long soaks, which can loosen crystals from the base.",
+     "Stiff wire brushes, which scratch crystal faces.",
+     "Hours of direct sun, which fades the color.",
+     "Ultrasonic cleaners on a cluster. Vibration can snap points and shake loose crystals.",
+     "Tossing it in a drawer with other rocks.",
+     "Polishing the natural crystal faces. They already have a glassy shine, and grinding them destroys what makes the cluster special."
+    ],
+    "by": "Claude, from web search",
+    "care": [
+     "Keep it out of direct sunlight. Long sun exposure can slowly fade the purple color, and you can't undo that.",
+     "Display it in indirect light at a steady room temperature.",
+     "Dust it often with a soft, dry brush. Do deep cleaning only now and then.",
+     "Store it upright on a soft cloth or foam. Wrap it separately from your other pieces.",
+     "Keep it away from your softer pieces. Quartz (Mohs 7) will scratch fossils, shark teeth and chalcopyrite if they rub together.",
+     "Handle it by the base or matrix rock, not by the crystal points. Points chip easily.",
+     "Avoid constant shower spray or condensation. Water can collect in the crevices."
+    ],
+    "cleaning": [
+     "Start dry. Use a soft paintbrush or makeup brush, or compressed air held upright from a distance, to clear dust from between the crystals.",
+     "Rinse briefly under lukewarm running water. Never use hot water, because sudden temperature changes can crack crystals.",
+     "If it is still dirty, use a soft toothbrush with a drop of mild dish soap. Brush gently between the points.",
+     "Rinse well so no soap film is left.",
+     "Pat it dry with a soft cloth. Let it air-dry fully, upside down for a bit, so no water sits in the crevices.",
+     "Don't soak it for long. Trapped water can loosen crystals from the base rock.",
+     "For rusty brown stains, ask a rockhound club or an experienced collector first. Some collectors use Iron Out, but it is a chemical process and not a first step.",
+     "Test any cleaner on a hidden spot first.",
+     "For your fossils, use a different method: dry brushing, a soft toothbrush, and a quick damp wipe only. Never soak them or use strong chemicals."
+    ],
+    "dontTumbleWith": [
+     "Fossils: brachiopod, coral, crab, gastropod, trilobite and vertebra",
+     "Shark teeth, including the megalodon and serrated ones",
+     "Peacock ore (chalcopyrite), which is softer and brittle",
+     "Pyrite, which is softer, can crumble and can stain the barrel",
+     "The arrowhead, which should keep its original surface",
+     "Any softer stone"
+    ],
+    "rotary": {
+     "bits": [
+      "Diamond burrs, coarse, medium and fine, in ball, cone and cylinder shapes. They are the main bits for quartz.",
+      "Diamond-coated cutting disc, used wet, for trimming the base.",
+      "Fine diamond sanding pads or diamond-coated sanding discs, for smoothing.",
+      "Felt polishing wheel with cerium oxide, for a final shine on a flat base.",
+      "Skip ordinary Dremel grinding stones. They are too soft for quartz."
+     ],
+     "steps": [
+      "Leave the crystal points and faces alone. Their natural shine is the value of the cluster.",
+      "Use the tool only to trim the back or base so it sits flat, or to tidy rough matrix rock away from the crystals.",
+      "Wear safety glasses and a dust mask. Quartz dust is harmful to breathe. Work outside or near a fan.",
+      "Keep the stone wet. Dribble water on it, or work in a shallow tray of water, and take frequent breaks so the tip doesn't overheat.",
+      "Run the tool at a low to medium speed, about 10,000 to 15,000 RPM. Faster speeds overheat the stone and burn out the bit.",
+      "Use a light touch and let the diamond do the work. Pushing hard can crack crystals.",
+      "Start with a coarse diamond burr to shape the base.",
+      "Switch to a medium and then a fine diamond burr to smooth it.",
+      "Only if you want a polished base, finish with 1500 to 3000 grit and then a felt wheel with cerium oxide at low speed.",
+      "Practice first on a scrap piece of quartz or on petrified wood, which also works well with a rotary tool.",
+      "Don't use a rotary tool on your fossils, shark teeth, trilobite or arrowhead. Their value is in their original surfaces, and grinding ruins that."
+     ],
+     "verdict": "Careful"
+    },
+    "similar": [
+     {
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=lavender%20amethyst%20crystal%20cluster"
+     },
+     {
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=lavender%20amethyst%20crystal%20cluster"
+     }
+    ],
+    "similarQuery": "lavender amethyst crystal cluster",
+    "sources": [
+     {
+      "n": "",
+      "t": "Amethyst Cluster Crystals: How to Choose, Identify, and Care for Real Clusters",
+      "u": "https://buyamethystcrystal.com/blog/amethyst-cluster-crystals/"
+     },
+     {
+      "n": "",
+      "t": "How To Clean Amethyst Stones Without Damaging Them",
+      "u": "https://brazilgems.com/blogs/news/how-to-clean-amethyst-stones-without-damaging-them"
+     },
+     {
+      "n": "",
+      "t": "How to Clean Amethyst: Care, Storage and Sunlight",
+      "u": "https://thebeworld.com/blogs/journal/amethyst-care-cleaning-storage"
+     },
+     {
+      "n": "",
+      "t": "How to Use a Dremel Tool to Cut and Polish Rocks",
+      "u": "https://rockhounding.org/rockhounding-articles/how-to-use-a-dremel-tool-to-cut-and-polish-rocks"
+     },
+     {
+      "n": "",
+      "t": "How to Polish Rocks with a Dremel: Step-by-Step Guide",
+      "u": "https://polishingrocks.com/how-to-polish-rocks-with-a-dremel/"
+     },
+     {
+      "n": "",
+      "t": "Information about amethyst: properties and polishing",
+      "u": "https://rocktumbler.nl/en/information-on-amethyst/"
+     },
+     {
+      "n": "",
+      "t": "Rock Tumbling Quartz: How to Get a Polish Without Chips",
+      "u": "https://tumblegrit.com/blog/tumbling-quartz"
+     }
+    ],
+    "tumbleNote": "A cluster's points would snap or get dull in a barrel, so tumble only loose, solid quartz pieces and plan on 2 to 4 weeks of coarse grit with plenty of ceramic media.",
+    "tumbleVerdict": "No, not as a cluster",
+    "tumbleWith": [
+     "Petrified wood (also quartz-family and about Mohs 7). Only tumble loose, solid pieces, not the cluster.",
+     "Other loose quartz pieces like agate, jasper or chalcedony, if you find any."
+    ],
+    "updated": "2026-12-20",
+    "videos": [
+     {
+      "n": "A how-to on cleaning quartz and its varieties, including amethyst.",
+      "t": "How To Clean Quartz Crystals & Amethyst",
+      "u": "https://www.youtube.com/watch?v=qLZZk0bKnkU"
+     },
+     {
+      "n": "Shows cutting gemstones with a Dremel diamond blade, then grinding and sanding.",
+      "t": "Gemstone Cutting with Dremel (grinding and sanding)",
+      "u": "https://www.youtube.com/watch?v=3Sigu80vrZY"
+     },
+     {
+      "n": "Shows the carving and polishing process on a stone with a rotary tool.",
+      "t": "Carve and Polish Any Stone with a Dremel or Rotary Tool",
+      "u": "https://www.youtube.com/watch?v=wBkr0tm1T1o"
+     }
+    ]
+   },
+   "photos": [
+    "photos/509b4d4d9a972fcbed2463f5f4f59197.jpg",
+    "photos/48b23c5398506218b60f0fc496be471f.jpg"
+   ]
+  },
+  {
    "id": "ae6c1221-2d37-422e-862e-b0e264da0d4b",
    "name": "Fossil shell (brachiopod or clam mold)",
    "type": "Fossil",
@@ -908,6 +1059,98 @@
    "photos": [
     "photos/1f8c0385e0363dd54937a3f7f927b3e9.jpg"
    ]
+  },
+  {
+   "id": "sheet-black-tourmaline",
+   "name": "Black tourmaline in matrix",
+   "type": "Mineral / crystal",
+   "count": 1,
+   "stage": "Raw",
+   "notes": "Identified from photo: black crystals with lengthwise grooves (striations) in white quartz/feldspar. Hardness about 7.5. Copied from the spreadsheet; no photo yet.",
+   "photos": []
+  },
+  {
+   "id": "sheet-blue-quartz",
+   "name": "Blue quartz / dumortierite quartz (likely)",
+   "type": "Rock",
+   "count": 1,
+   "stage": "Sanded / shaped",
+   "notes": "Identified from photo: pale blue speckled granular stone with a darker blue vein. Already shaped and smooth with a satin finish. Confirm: it should scratch glass. If it doesn't, it may be angelite (soft, about 3.5) – keep that out of the tumbler and away from water. Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "photos": []
+  },
+  {
+   "id": "sheet-green-fluorite",
+   "name": "Green fluorite",
+   "type": "Mineral / crystal",
+   "count": 1,
+   "stage": "Raw",
+   "notes": "Identified from photo: glassy green, flat stepped breakage planes with rainbow flashes. Confirm: a steel knife scratches it, a copper coin doesn't, and it won't fizz in vinegar (green calcite would). Hardness about 4. Copied from the spreadsheet; no photo yet.",
+   "photos": []
+  },
+  {
+   "id": "sheet-orbicular-jasper",
+   "name": "Orbicular / leopard skin jasper (likely)",
+   "type": "Rock",
+   "count": 1,
+   "stage": "Raw",
+   "color": "Tan, dark gray-green, pink spots",
+   "where": "Salted gem mine, North Carolina",
+   "notes": "Scratches glass. Tan orbs with radiating texture outlined in dark gray-green matrix, a few pink spots. Salted-mine material is usually imported, so the original source is unknown. Hardness about 6.5. Copied from the spreadsheet; no photo yet.",
+   "photos": []
+  },
+  {
+   "id": "sheet-picture-jasper",
+   "name": "Polychrome / picture jasper",
+   "type": "Rock",
+   "count": 1,
+   "stage": "Raw",
+   "notes": "Identified from photo: opaque red, cream and gray bands with smooth curved (conchoidal) breaks. Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "photos": []
+  },
+  {
+   "id": "sheet-quartz",
+   "name": "Quartz",
+   "type": "Mineral / crystal",
+   "count": 1,
+   "stage": "Raw",
+   "notes": "Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "photos": []
+  },
+  {
+   "id": "sheet-rose-quartz",
+   "name": "Rose quartz",
+   "type": "Mineral / crystal",
+   "count": 1,
+   "stage": "Raw",
+   "notes": "Identified from photo: pale pink, glassy, curved shell-like breaks, no flat planes. Confirm: it scratches glass. Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "photos": []
+  },
+  {
+   "id": "sheet-rose-quartz-2",
+   "name": "Rose quartz #2 (pale)",
+   "type": "Mineral / crystal",
+   "count": 1,
+   "stage": "Raw",
+   "notes": "Identified from photo: pale pink/lavender, frosted, chunky breaks with a few yellow patches. Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "photos": []
+  },
+  {
+   "id": "sheet-tigers-eye-1",
+   "name": "Tiger's eye (likely)",
+   "type": "Mineral / crystal",
+   "count": 1,
+   "stage": "Raw",
+   "notes": "Identified from photo: golden fibrous layer with dark brown ironstone. Confirm: tilt under a light; a silky band of light that moves = tiger's eye. If it looks like wood grain with rings/knots and no moving shine, it may be petrified wood (same hardness, same care). Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "photos": []
+  },
+  {
+   "id": "sheet-tigers-eye-2",
+   "name": "Tiger's eye #2",
+   "type": "Mineral / crystal",
+   "count": 1,
+   "stage": "Sanded / shaped",
+   "notes": "Identified from photo: golden and brown bands with a blue-gray streak. Already smoothed. Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "photos": []
   },
   {
    "id": "small-serrated-tooth",
