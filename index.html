@@ -84,6 +84,9 @@ header p{margin:6px 0 0;opacity:.8}
 .box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
 .box h3{margin:0 0 8px;font-size:21px;font-weight:800}
 .box h4{margin:14px 0 4px;font-size:16px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:4px 28px}
+.ft{margin:2px 0 0}
+.why{margin:6px 0 0;font-size:.92em;border-left:3px solid var(--acc,#e07a2e);padding-left:10px}
 .box ul{margin:4px 0 0;padding-left:20px}.box li{margin:4px 0}
 .verdict{display:inline-block;font-size:14px;font-weight:700;padding:3px 12px;border-radius:999px;margin-left:8px;vertical-align:middle}
 .v-Yes{background:var(--ok)}.v-Careful{background:var(--care)}.v-No{background:var(--no)}
@@ -167,7 +170,7 @@ function drawDetail(r){
   [['Stage',r.stage],['Color',r.color],['Where found',r.where],['Date found',r.date]].forEach(([k,v])=>{if(v){f.append(el('dt',null,k),el('dd',null,v))}});
   $('dNotes').textContent=r.notes||'';$('dNotes').classList.toggle('hidden',!r.notes);
   photoIx=0;drawPhotos(r);
-  const G=$('guide');G.innerHTML='';const g=r.guide;
+  const G=$('guide');G.innerHTML='';const g=r.guide;drawFactCard(r,G);
   if(!g){G.append(el('p','sub','The care guide for this one will appear after the next nightly update.'));return}
   const cols=el('div','cols');
   const c1=box('Care and cleaning');
@@ -195,6 +198,17 @@ function drawDetail(r){
   if(PI){const sg=el('div','simgrid');s.append(sg,el('p','credit','Photos from Wikimedia Commons; tap one to see who took it and its license.'));loadCommons(query,sg)}
   const lk=el('div','links');(g.similar||[]).forEach(x=>{const u=safe(x.u);if(!u)return;const a=el('a',null,x.t+' ↗');a.href=u;a.target='_blank';a.rel='noopener';lk.append(a)});s.append(lk);G.append(s);
   if(g.sources?.length){const so=box('Where the advice came from');so.style.marginTop='18px';const lk2=el('div','links');g.sources.forEach(x=>{const u=safe(x.u);if(!u)return;const a=el('a',null,x.t);a.href=u;a.target='_blank';a.rel='noopener';lk2.append(a)});so.append(lk2,el('p','credit',`Looked up ${g.updated||''}${g.by?' · '+g.by:''}`));G.append(so)}
+}
+function drawFactCard(r,G){
+  const f=r.facts;if(!f)return;
+  const b=box('Fact card');b.style.marginTop='28px';
+  if(f.idu){const p=el('p','why',f.idu);p.prepend(verdict('Careful','Not sure what it is'),' ');b.append(p)}
+  const grid=el('div','fgrid');
+  [['made','What it’s made of'],['forms','How it forms'],['found','Where it’s usually found'],['age','How old it is'],['critter','What it was in life']].forEach(([k,t])=>{const x=f[k];if(!x?.t)return;
+    const d=el('div'),h=el('h4',null,t);if(x.u)h.append(' ',verdict('Careful','Not sure'));d.append(h,el('p','ft',x.t));if(x.u)d.append(el('p','why',x.u));grid.append(d)});
+  b.append(grid);
+  if(f.sources?.length){const lk=el('div','links');f.sources.forEach(x=>{const u=safe(x.u);if(!u)return;const a=el('a',null,x.t);a.href=u;a.target='_blank';a.rel='noopener';lk.append(a)});b.append(el('h4',null,'Sources'),lk)}
+  b.append(el('p','credit',`Filled in ${f.updated||''}${f.by?' · '+f.by:''}`));G.append(b);
 }
 function drawPhotos(r){
   const st=$('stage'),th=$('thumbs');st.innerHTML='';th.innerHTML='';const ps=(r.photos||[]).map(safe).filter(Boolean);

@@ -1,5 +1,5 @@
 {
- "generated": "December 20, 2026",
+ "generated": "December 22, 2026",
  "rocks": [
   {
    "id": "39d3c231-a549-4022-ace9-03fe0bbf7cf8",
@@ -147,6 +147,34 @@
      }
     ]
    },
+   "facts": {
+    "made": {
+     "t": "Quartz, colored purple by traces of iron, with cream crystals that look like calcite.",
+     "u": "The calcite is judged from the photo. A knife would scratch calcite but not quartz."
+    },
+    "forms": {
+     "t": "Water carrying silica seeped into gas bubbles in old lava, and crystals grew inward. Natural radiation then turned the iron purple.",
+     "u": ""
+    },
+    "found": {
+     "t": "Southern Brazil and northern Uruguay are the biggest sources.",
+     "u": "The dark, greenish rock on the back fits lava from there, but other countries have similar pieces."
+    },
+    "sources": [
+     {
+      "t": "Mineralium Deposita: amethyst geodes of Uruguay",
+      "u": "https://link.springer.com/article/10.1007/s00126-024-01310-2"
+     },
+     {
+      "t": "National Museums Scotland: amethyst geode",
+      "u": "https://nms.ac.uk/explore-our-collections/stories/natural-sciences/amethyst-geode"
+     }
+    ],
+    "forName": "Light-colored quartz (lavender amethyst) cluster",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
+   },
    "photos": [
     "photos/509b4d4d9a972fcbed2463f5f4f59197.jpg",
     "photos/48b23c5398506218b60f0fc496be471f.jpg"
@@ -223,6 +251,42 @@
       "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
      }
     ]
+   },
+   "facts": {
+    "made": {
+     "t": "Stone filling in the shape of the shell, with pale minerals (probably calcite) in the cracks.",
+     "u": "Not tested. A drop of vinegar on a hidden spot of a white line would fizz if it is calcite."
+    },
+    "forms": {
+     "t": "Mud filled the closed shell and hardened. The shell itself often dissolved, leaving a stone copy. Cracks later filled with minerals.",
+     "u": ""
+    },
+    "found": {
+     "t": "Very common in old seabed limestone, shale and mudstone around the world.",
+     "u": ""
+    },
+    "age": {
+     "t": "Unknown. Brachiopods were most common before about 252 million years ago. Clams took over after that.",
+     "u": "Can't be narrowed until we know which animal it is and where it came from."
+    },
+    "critter": {
+     "t": "Either a brachiopod or a clam. Both lived on the seafloor and filtered food from the water, but they are not closely related.",
+     "u": "A brachiopod shell is even left to right. A clam's two shells usually mirror each other. Photos from the hinge and edge would tell."
+    },
+    "idu": "Brachiopod or clam, not settled.",
+    "sources": [
+     {
+      "t": "Digital Atlas of Ancient Life: brachiopods vs. clams",
+      "u": "https://digitalatlasofancientlife.org/learn/brachiopoda-vs-bivalvia"
+     },
+     {
+      "t": "British Geological Survey: brachiopods",
+      "u": "https://www.bgs.ac.uk/?p=19466"
+     }
+    ],
+    "forName": "Fossil shell (brachiopod or clam mold)",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research"
    },
    "photos": [
     "photos/5029d246faaa3f67fcedc23656072fb1.jpg"
@@ -308,6 +372,38 @@
       "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
      }
     ]
+   },
+   "facts": {
+    "made": {
+     "t": "Fossil bone: the original calcium phosphate (apatite), with its pores filled by minerals such as iron oxides, silica or calcite.",
+     "u": "Which minerals fill this one hasn't been tested."
+    },
+    "forms": {
+     "t": "The animal was buried quickly, often by river sand or mud. Groundwater then filled the tiny spaces in the bone with minerals.",
+     "u": ""
+    },
+    "found": {
+     "t": "Dark, glossy bones like this are often sold from the Kem Kem beds of Morocco, old river and delta deposits.",
+     "u": "That is a guess from its look. The real source is unknown."
+    },
+    "age": {
+     "t": "Roughly 95 to 100 million years if it is from the Kem Kem beds.",
+     "u": "Only holds if the Moroccan guess is right. Otherwise the age is unknown."
+    },
+    "critter": {
+     "t": "A large backboned animal. Dinosaur is possible (about 30 to 40%), and crocodile relatives, turtles and big fish are found in the same beds.",
+     "u": "The animal is not identified. A clear pocket on both sides would favor dinosaur."
+    },
+    "idu": "Fossil bone is near certain. Vertebra is likely. Dinosaur is only a maybe.",
+    "sources": [
+     {
+      "t": "ZooKeys: Kem Kem Group of Morocco",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7188693"
+     }
+    ],
+    "forName": "Fossil vertebra (centrum), possibly dinosaur",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research"
    },
    "photos": [
     "photos/f00f59823fa24e828477bdb5f47969a3.jpg",
@@ -401,6 +497,42 @@
       "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
      }
     ]
+   },
+   "facts": {
+    "made": {
+     "t": "Fossil tooth root, mostly calcium phosphate (apatite), stained black by minerals.",
+     "u": ""
+    },
+    "forms": {
+     "t": "Sharks shed teeth all their lives. The teeth sank, were buried in sand or mud, and minerals slowly replaced and filled them. This one was then worn down, probably by water.",
+     "u": ""
+    },
+    "found": {
+     "t": "Same places as other megalodon teeth: the Carolinas, Florida, Maryland and Virginia coasts and rivers.",
+     "u": ""
+    },
+    "age": {
+     "t": "About 20 to 3.6 million years old, if it is megalodon.",
+     "u": "Depends on the ID, and the blade that would prove it is mostly gone."
+    },
+    "critter": {
+     "t": "Megalodon (Otodus megalodon), the largest shark known. It ate whales and other big sea animals. Its exact length is still debated, because mostly teeth and a few backbones survive.",
+     "u": "Likely megalodon from its size, thick root and tan band, but a related giant shark is possible."
+    },
+    "idu": "Likely, not certain: the blade is worn away.",
+    "sources": [
+     {
+      "t": "Natural History Museum: megalodon",
+      "u": "https://nhm.ac.uk/discover/megalodon--the-truth-about-the-largest-shark-that-ever-lived.html"
+     },
+     {
+      "t": "UW Oshkosh: megalodon extinction study",
+      "u": "https://uwosh.edu/today/?p=72140"
+     }
+    ],
+    "forName": "Worn shark tooth, root side (likely megalodon)",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research"
    },
    "photos": [
     "photos/e8065b5f1e1dab5d85340cd74009930a.jpg"
@@ -499,6 +631,38 @@
      }
     ]
    },
+   "facts": {
+    "made": {
+     "t": "Usually calcite, and sometimes silica.",
+     "u": "A knife scratches calcite but not silica, so that would settle it."
+    },
+    "forms": {
+     "t": "Many tiny coral animals built joined limestone cups. The colony was buried on the seafloor and turned to stone.",
+     "u": ""
+    },
+    "found": {
+     "t": "Old reef rocks. In the US: Michigan, Iowa, Indiana, Ohio and New York.",
+     "u": "Your pieces could be from elsewhere."
+    },
+    "age": {
+     "t": "About 393 to 382 million years if it is Hexagonaria from Michigan. Favosites covers a wider span, about 450 to 251 million years.",
+     "u": "Depends on which coral it is."
+    },
+    "critter": {
+     "t": "A colony of small soft animals related to jellyfish and sea anemones. Each cup held one, which caught food with tentacles.",
+     "u": "Coral is likely. Favosites or Hexagonaria isn't settled: Hexagonaria cups show thin lines running in to the center."
+    },
+    "sources": [
+     {
+      "t": "University of Michigan: backyard fossil corals",
+      "u": "https://umorf.ummp.lsa.umich.edu/wp/mi-backyard-fossils-corals/"
+     }
+    ],
+    "forName": "Fossil coral (colonial)",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
+   },
    "photos": [
     "photos/24424b4ac4fd81cb1862f501af29e4c5.jpg"
    ]
@@ -573,6 +737,33 @@
       "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
      }
     ]
+   },
+   "facts": {
+    "made": {
+     "t": "Probably calcite, from the animal's hard outer shell.",
+     "u": "Not tested."
+    },
+    "forms": {
+     "t": "The hard shell was buried in fine seabed mud before it fell apart, then mineralized.",
+     "u": ""
+    },
+    "found": {
+     "t": "Depends on what it is. Fossil crabs, sea urchins and trilobites all come from old seabed rocks.",
+     "u": "No useful location until it is identified."
+    },
+    "age": {
+     "t": "Unknown. Trilobite would mean older than 252 million years. Crab would mean younger than about 200 million. Sea urchins cover both.",
+     "u": "The three candidates give very different ages."
+    },
+    "critter": {
+     "t": "Possibly a crab. It could also be a trilobite's head or a sea urchin.",
+     "u": "Low to medium confidence. A photo of the underside is the best next step."
+    },
+    "idu": "Crab is only a possibility.",
+    "sources": [],
+    "forName": "Fossil crab shell (possible)",
+    "updated": "2026-12-22",
+    "by": "Claude, general knowledge (no web source yet)"
    },
    "photos": [
     "photos/4af3442fd910201921f91ba5e0ef2ff4.jpg"
@@ -651,6 +842,38 @@
       "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
      }
     ]
+   },
+   "facts": {
+    "made": {
+     "t": "Seashell, calcium carbonate (aragonite or calcite), largely the original shell.",
+     "u": "Not tested. Some fossil shells are fully replaced."
+    },
+    "forms": {
+     "t": "The snail died, its shell was buried in sandy seabed, and it was protected well enough to keep its shape.",
+     "u": ""
+    },
+    "found": {
+     "t": "Shell beds along coastal plains, such as Florida, the Carolinas and the US Gulf Coast.",
+     "u": ""
+    },
+    "age": {
+     "t": "Probably younger than 66 million years, and possibly just a few million.",
+     "u": "A guess from the fresh-looking shell. Without the layer it came from, the age isn't known."
+    },
+    "critter": {
+     "t": "A sea snail, likely a volute or a relative. Many of these hunted other shellfish on sandy seabeds.",
+     "u": "The family is a guess from the shape. The shell opening would settle it."
+    },
+    "idu": "Sea snail is certain. Which kind is not.",
+    "sources": [
+     {
+      "t": "Smithsonian: fossil volute, Florida",
+      "u": "https://qrius.si.edu/browse/object/11445419"
+     }
+    ],
+    "forName": "Fossil sea snail (gastropod)",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research"
    },
    "photos": [
     "photos/af6fccf233812c49e7ef4dacb4745f53.jpg"
@@ -746,6 +969,42 @@
      }
     ]
    },
+   "facts": {
+    "made": {
+     "t": "Fossil tooth: a hard enamel-like coat over dentine. Both are calcium phosphate (apatite), darkened by minerals from the seabed.",
+     "u": ""
+    },
+    "forms": {
+     "t": "Sharks shed teeth all their lives. The teeth sank, were buried in sand or mud, and minerals slowly replaced and filled them.",
+     "u": ""
+    },
+    "found": {
+     "t": "Coasts and rivers over old seabeds worldwide. In the US, the Carolinas, Florida, Maryland and Virginia.",
+     "u": ""
+    },
+    "age": {
+     "t": "About 20 to 3.6 million years old, the span when megalodon lived.",
+     "u": "The tooth's own age can't be narrowed without knowing which rock layer it came from. Sources put the species' start anywhere from 23 to 16 million years ago."
+    },
+    "critter": {
+     "t": "Megalodon (Otodus megalodon), the largest shark known. It ate whales and other big sea animals. Its exact length is still debated, because mostly teeth and a few backbones survive.",
+     "u": ""
+    },
+    "sources": [
+     {
+      "t": "Natural History Museum: megalodon",
+      "u": "https://nhm.ac.uk/discover/megalodon--the-truth-about-the-largest-shark-that-ever-lived.html"
+     },
+     {
+      "t": "UW Oshkosh: megalodon extinction study",
+      "u": "https://uwosh.edu/today/?p=72140"
+     }
+    ],
+    "forName": "Megalodon shark tooth",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
+   },
    "photos": [
     "photos/5a3e20d29b80d5752267359516a4e24c.jpg"
    ]
@@ -813,6 +1072,34 @@
     "tumbleWith": [],
     "updated": "2026-12-20",
     "videos": []
+   },
+   "facts": {
+    "made": {
+     "t": "Chalcopyrite (copper, iron and sulfur) with a paper-thin tarnish that makes the colors.",
+     "u": "Could be bornite, a similar copper mineral. Shops use the name for both."
+    },
+    "forms": {
+     "t": "Copper minerals grow from hot, metal-rich water underground. The bright colors on shop pieces are often added with acid.",
+     "u": "I can't tell from a photo whether your color is natural."
+    },
+    "found": {
+     "t": "Copper mines worldwide. Much of what is sold comes from Mexico.",
+     "u": "The Mexico part is common trade knowledge, not confirmed for yours."
+    },
+    "sources": [
+     {
+      "t": "Geology.com: bornite and peacock ore",
+      "u": "https://geology.com/minerals/bornite.shtml"
+     },
+     {
+      "t": "FossilEra: peacock ore from Mexico",
+      "u": "https://www.fossilera.com/minerals/6-brilliant-peacock-ore-mexico"
+     }
+    ],
+    "forName": "Peacock ore (chalcopyrite)",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
    },
    "photos": [
     "photos/21c4c0c62aa64a041e7e2637eca602fd.jpg"
@@ -922,6 +1209,42 @@
      }
     ]
    },
+   "facts": {
+    "made": {
+     "t": "Mostly quartz (chalcedony) that replaced the wood. Iron gives the reds, yellows and browns.",
+     "u": ""
+    },
+    "forms": {
+     "t": "Trees were buried fast by river mud or volcanic ash, away from air. Water carrying silica soaked in and copied the wood, sometimes down to the cells.",
+     "u": ""
+    },
+    "found": {
+     "t": "Arizona, Utah, Wyoming, Washington and Oregon in the US, plus Madagascar and Indonesia.",
+     "u": ""
+    },
+    "age": {
+     "t": "Unknown for yours. The famous Arizona wood is about 225 million years old, but other sites are only a few million.",
+     "u": "You have 14 pieces, and they may not all be from one place or time."
+    },
+    "critter": {
+     "t": "Not a critter but a tree. Conifers are the most common.",
+     "u": "The kind of tree needs a close look at a polished end."
+    },
+    "sources": [
+     {
+      "t": "National Park Service: petrified wood",
+      "u": "https://www.nps.gov/pefo/learn/nature/petrified-wood.htm"
+     },
+     {
+      "t": "National Park Service: age of the Petrified Forest trees",
+      "u": "https://www.nps.gov/subjects/science/nrca_pefo.htm"
+     }
+    ],
+    "forName": "Petrified wood",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
+   },
    "photos": [
     "photos/6f9856e9e85210493181cf0b26b301dd.jpg"
    ]
@@ -979,6 +1302,30 @@
     "tumbleWith": [],
     "updated": "2026-12-20",
     "videos": []
+   },
+   "facts": {
+    "made": {
+     "t": "Chert or flint, which is very fine-grained quartz.",
+     "u": "Judged from the photo. It should scratch glass, but don't test it on the point."
+    },
+    "forms": {
+     "t": "The stone forms in limestone as silica gathers into hard lumps. A person then shaped it by striking and pressing off flakes.",
+     "u": ""
+    },
+    "found": {
+     "t": "Chert is found across much of the world. Points sold in mining buckets are usually modern, handmade copies.",
+     "u": "I can't tell from a photo whether yours is old or modern. A local archaeologist or museum could."
+    },
+    "sources": [
+     {
+      "t": "Geology.com: chert",
+      "u": "https://geology.com/rocks/chert.shtml"
+     }
+    ],
+    "forName": "Projectile point (arrowhead)",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
    },
    "photos": [
     "photos/bd91448a6a6a43ec649bcae75fd677ba.jpg"
@@ -1056,6 +1403,34 @@
      }
     ]
    },
+   "facts": {
+    "made": {
+     "t": "Iron sulfide (iron and sulfur). The gold color is why it's called fool's gold, though some pyrite does hold tiny amounts of real gold.",
+     "u": ""
+    },
+    "forms": {
+     "t": "Grows where iron and sulfur meet with little oxygen: in hot-water veins, coal, shale and seabed mud.",
+     "u": ""
+    },
+    "found": {
+     "t": "Worldwide. Peru and Spain are famous for showy pieces.",
+     "u": "Peru is a common source for bucket pyrite, but yours isn't confirmed."
+    },
+    "sources": [
+     {
+      "t": "Geology.com: pyrite",
+      "u": "https://geology.com/minerals/pyrite.shtml"
+     },
+     {
+      "t": "University of Waterloo: pyrite",
+      "u": "https://uwaterloo.ca/earth-sciences-museum/resources/detailed-rocks-and-minerals-articles/pyrite"
+     }
+    ],
+    "forName": "Pyrite",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
+   },
    "photos": [
     "photos/1f8c0385e0363dd54937a3f7f927b3e9.jpg"
    ]
@@ -1067,6 +1442,104 @@
    "count": 1,
    "stage": "Raw",
    "notes": "Identified from photo: black crystals with lengthwise grooves (striations) in white quartz/feldspar. Hardness about 7.5. Copied from the spreadsheet; no photo yet.",
+   "guide": {
+    "avoid": [
+     "Ultrasonic and steam cleaners.",
+     "Hot water or moving it straight from cold to warm.",
+     "Acid soaks unless you know what the white matrix is; some matrix minerals react."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Tourmaline is hard (7–7.5) but only fair in toughness, and black tourmaline is brittle and splits across its long grooved crystals, so handle it by the matrix and don't drop it.",
+     "It's stable in light and won't fade on open display.",
+     "Keep it away from heat and sudden temperature changes, which can crack it."
+    ],
+    "cleaning": [
+     "Dust with a soft brush.",
+     "For dirt, use lukewarm, mildly soapy water and a soft toothbrush, then rinse and let it air dry. Keep the water about the same temperature as the stone."
+    ],
+    "dontTumbleWith": [
+     "Anything: the crystals crack across their grooves and the softer white matrix wears into pits"
+    ],
+    "hardness": 7.5,
+    "rotary": {
+     "bits": [],
+     "steps": [
+      "This is a natural crystal-in-matrix specimen; grinding would ruin the crystal faces and the brittle crystals tend to snap along their grooves. Enjoy it as it is."
+     ],
+     "verdict": "No"
+    },
+    "similar": [
+     {
+      "q": "black tourmaline schorl in quartz matrix",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=black+tourmaline+schorl+in+quartz+matrix"
+     },
+     {
+      "q": "black tourmaline schorl in quartz matrix",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=black+tourmaline+schorl+in+quartz+matrix"
+     }
+    ],
+    "sources": [
+     {
+      "t": "GIA: Tourmaline care and cleaning",
+      "u": "https://www.gia.edu/tourmaline-care-cleaning"
+     },
+     {
+      "t": "MineralFYI: how to clean minerals safely",
+      "u": "https://mineralfyi.com/guide/how-to-clean-minerals-safely/"
+     },
+     {
+      "t": "New Mexico Mineral Symposium: cleaning mineral specimens",
+      "u": "https://geoinfo.nmt.edu/museum/nmms/abstracts/view.cfm?aid=334"
+     }
+    ],
+    "tumbleNote": "If you ever want a tumbled piece, use loose single crystals without matrix, run them with plenty of ceramic media and the quartz group, and expect some to break.",
+    "tumbleVerdict": "Not a good tumbler; keep it as a specimen",
+    "tumbleWith": [],
+    "updated": "2026-12-21",
+    "videos": [
+     {
+      "n": "A collector cleaning up freshly dug black tourmaline crystals and specimens.",
+      "t": "Tourmaline Crystal Bounty Cleaned Up",
+      "u": "https://www.youtube.com/watch?v=SBND0yl1zQY"
+     },
+     {
+      "n": "Why to identify coatings and matrix before you scrub or soak.",
+      "t": "Before You Clean That Crystal, Check What You're About to Remove",
+      "u": "https://www.youtube.com/watch?v=LJ7naChaLsw"
+     }
+    ]
+   },
+   "facts": {
+    "made": {
+     "t": "Schorl, the iron-rich black tourmaline: a complex mineral with boron, aluminum, iron and silica. The white rock is quartz or feldspar.",
+     "u": "Which white mineral it is hasn't been tested."
+    },
+    "forms": {
+     "t": "Late in the cooling of granite, in coarse veins called pegmatites, where boron is concentrated.",
+     "u": ""
+    },
+    "found": {
+     "t": "Brazil, Namibia, Pakistan and Madagascar, plus Maine, California and South Dakota in the US.",
+     "u": ""
+    },
+    "sources": [
+     {
+      "t": "Wisconsin Geological Survey: tourmaline",
+      "u": "https://home.wgnhs.wisc.edu/?p=1896"
+     },
+     {
+      "t": "Minerals.net: schorl",
+      "u": "https://www.minerals.net/mineral/schorl.aspx"
+     }
+    ],
+    "forName": "Black tourmaline in matrix",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
+   },
    "photos": []
   },
   {
@@ -1076,6 +1549,124 @@
    "count": 1,
    "stage": "Sanded / shaped",
    "notes": "Identified from photo: pale blue speckled granular stone with a darker blue vein. Already shaped and smooth with a satin finish. Confirm: it should scratch glass. If it doesn't, it may be angelite (soft, about 3.5) – keep that out of the tumbler and away from water. Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "guide": {
+    "avoid": [
+     "Harsh chemicals.",
+     "If it turns out NOT to scratch glass, it may be a soft look-alike; keep that one out of water and out of the tumbler."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Dumortierite quartz is quartz colored by blue dumortierite fibers, about 7 in hardness and tough. Very durable.",
+     "Fine on open display; it's natural and not usually treated."
+    ],
+    "cleaning": [
+     "Rinse with warm, soapy water and a soft brush, then dry with a cloth."
+    ],
+    "dontTumbleWith": [
+     "Green fluorite",
+     "Pyrite",
+     "Peacock ore",
+     "Fossils"
+    ],
+    "hardness": 7,
+    "rotary": {
+     "bits": [
+      "Diamond burrs and diamond wheel points, about 120–180 grit, for shaping",
+      "Diamond or silicon carbide sanding discs/drums from about 400 up to 3000 grit",
+      "Felt or leather polishing wheel with cerium oxide (best for quartz) or aluminum oxide"
+     ],
+     "steps": [
+      "Clamp or firmly hold the stone and keep it and the bit wet the whole time (a shallow dish of water or a drip); this cools the stone and keeps silica dust down.",
+      "Wear safety glasses and a dust mask, and keep the tool's motor away from the water.",
+      "Since it's already shaped and satin-smooth, you can skip the burr below and start with a fine disc (about 600 grit) on any spots you want to fix.",
+      "If you do reshape it, use a diamond burr at low to medium speed and a light touch; pressing hard burns out the bit and heats the stone.",
+      "Smooth out the scratches with finer and finer discs, rinsing and checking under good light before each step.",
+      "Polish with a felt wheel and cerium oxide or aluminum oxide paste. Skip the red rouge that comes with Dremel kits; it's iron oxide and can stain cracks and pits."
+     ],
+     "verdict": "Yes"
+    },
+    "similar": [
+     {
+      "q": "dumortierite quartz tumbled",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=dumortierite+quartz+tumbled"
+     },
+     {
+      "q": "dumortierite quartz tumbled",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=dumortierite+quartz+tumbled"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Minerals.net: dumortierite",
+      "u": "https://www.minerals.net/gemstone/dumortierite"
+     },
+     {
+      "t": "RockTumbler.com: rock tumbler instructions",
+      "u": "https://rocktumbler.com/tips/rock-tumbler-instructions"
+     },
+     {
+      "t": "Rock Seeker: polishing stones with a Dremel",
+      "u": "https://rockseeker.com/?p=6450"
+     }
+    ],
+    "tumbleNote": "It's already shaped, so skip coarse and medium grit and go straight to pre-polish and polish for a glossy finish.",
+    "tumbleVerdict": "Tumbles well with the quartz group",
+    "tumbleWith": [
+     "Quartz",
+     "Rose quartz",
+     "Tiger's eye",
+     "Picture jasper",
+     "Orbicular jasper"
+    ],
+    "updated": "2026-12-21",
+    "videos": [
+     {
+      "n": "Cleaning up between stages and running quartz in medium grit.",
+      "t": "Rock Tumbling Quartz - Step 2 - Fine Shaping with Medium Grit",
+      "u": "https://www.youtube.com/watch?v=29FQC-U445o"
+     },
+     {
+      "n": "Diamond grinding bits to shape, wet/dry sanding discs to polish a quartz-family stone.",
+      "t": "Dremel Rock Polishing - Moss Agate",
+      "u": "https://www.youtube.com/watch?v=wpFCKmvfddA"
+     },
+     {
+      "n": "Shaping with diamond bits, sanding and polishing, plus time and cost.",
+      "t": "How to Polish Rocks with a Dremel (Step-by-Step Guide)",
+      "u": "https://www.youtube.com/watch?v=kW6uyURbRYU"
+     }
+    ]
+   },
+   "facts": {
+    "made": {
+     "t": "Quartz colored by blue dumortierite, a mineral with aluminum and boron.",
+     "u": "Depends on the ID. If it can't scratch glass, it may be angelite (calcium sulfate) instead."
+    },
+    "forms": {
+     "t": "Forms in aluminum-rich rock changed by heat, hot water or nearby magma.",
+     "u": ""
+    },
+    "found": {
+     "t": "Brazil and Madagascar, plus Nevada, Arizona and California in the US.",
+     "u": ""
+    },
+    "idu": "Likely, not certain. The glass scratch test would settle it.",
+    "sources": [
+     {
+      "t": "Galleries.com: dumortierite",
+      "u": "https://galleries.com/minerals/silicate/dumortie/dumortie.htm"
+     },
+     {
+      "t": "Minerals.net: dumortierite",
+      "u": "https://minerals.net/mineral/dumortierite.aspx"
+     }
+    ],
+    "forName": "Blue quartz / dumortierite quartz (likely)",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research"
+   },
    "photos": []
   },
   {
@@ -1085,6 +1676,124 @@
    "count": 1,
    "stage": "Raw",
    "notes": "Identified from photo: glassy green, flat stepped breakage planes with rainbow flashes. Confirm: a steel knife scratches it, a copper coin doesn't, and it won't fizz in vinegar (green calcite would). Hardness about 4. Copied from the spreadsheet; no photo yet.",
+   "guide": {
+    "avoid": [
+     "Ultrasonic and steam cleaners; vibration and heat can start cracks along the cleavage planes.",
+     "Hot water or sudden temperature changes.",
+     "Long soaks and acids."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Fluorite is soft (4) and splits easily along flat planes in four directions, so handle it gently and don't drop it.",
+     "Store it apart from harder stones like quartz, which will scratch it.",
+     "Keep it out of direct sun; some fluorite colors fade with strong light or heat."
+    ],
+    "cleaning": [
+     "Dust with a soft brush.",
+     "If needed, a quick rinse in cool water with a drop of dish soap, then pat dry right away."
+    ],
+    "dontTumbleWith": [
+     "Quartz",
+     "Rose quartz",
+     "Jaspers",
+     "Tiger's eye",
+     "Any harder stone, which would grind it away"
+    ],
+    "hardness": 4,
+    "rotary": {
+     "bits": [
+      "Fine diamond burrs (400 grit or finer)",
+      "Rubber or silicone polishing points",
+      "Felt wheel with aluminum oxide polish"
+     ],
+     "steps": [
+      "Fluorite cuts very fast and chips along its flat planes, so use the lowest speed and almost no pressure.",
+      "Keep it wet and wear a dust mask.",
+      "Smooth with fine diamond or rubber polishing points rather than coarse burrs.",
+      "Finish by hand or with a felt wheel and aluminum oxide polish. Expect a soft, satiny shine rather than a glassy one."
+     ],
+     "verdict": "Careful"
+    },
+    "similar": [
+     {
+      "q": "green fluorite crystal",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=green+fluorite+crystal"
+     },
+     {
+      "q": "green fluorite crystal",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=green+fluorite+crystal"
+     }
+    ],
+    "sources": [
+     {
+      "t": "University of Minnesota: fluorite",
+      "u": "https://commonminerals.esci.umn.edu/minerals-f/fluorite"
+     },
+     {
+      "t": "Natural History Museum of Utah: fluorite",
+      "u": "https://nhmu.utah.edu/blog/2021/fluorite-utah"
+     },
+     {
+      "t": "SkyJems: fluorite color stability",
+      "u": "https://skyjems.ca/pages/encyclopedia-fluorspar"
+     },
+     {
+      "t": "The Rock Shed: polishing soft stones like fluorite",
+      "u": "https://www.rockshed.com/?p=1047"
+     }
+    ],
+    "tumbleNote": "Tumble fluorite by itself with plenty of ceramic media or plastic pellets, use short runs and check often. Many tumblers finish soft stones in dry corn cob with polish. It's tricky even for experienced tumblers.",
+    "tumbleVerdict": "Only alone, with lots of cushioning",
+    "tumbleWith": [],
+    "updated": "2026-12-21",
+    "videos": [
+     {
+      "n": "A full fluorite tumble with timings for each stage.",
+      "t": "TUMBLING FLUORITE - From Start to Finish!",
+      "u": "https://www.youtube.com/watch?v=jZ4Ifii8vOE"
+     },
+     {
+      "n": "Step-by-step tips for one of the hardest minerals to tumble well.",
+      "t": "HOW TO Polish Fluorite in a tumbler",
+      "u": "https://www.youtube.com/watch?v=I-zthJ2Wdj4"
+     },
+     {
+      "n": "What went right and wrong on a first fluorite batch.",
+      "t": "My first attempt at tumbling fluorite",
+      "u": "https://www.youtube.com/watch?v=CpGnG0YdPKs"
+     }
+    ]
+   },
+   "facts": {
+    "made": {
+     "t": "Calcium fluoride. Traces of other elements give the green.",
+     "u": ""
+    },
+    "forms": {
+     "t": "Grows from warm, mineral-rich water in veins and in limestone, often beside lead and zinc ores.",
+     "u": ""
+    },
+    "found": {
+     "t": "China, Mexico, South Africa and Mongolia. In the US, mostly Illinois, where it is the state mineral, and Kentucky.",
+     "u": ""
+    },
+    "sources": [
+     {
+      "t": "Illinois State Museum: fluorite",
+      "u": "https://exhibits.museum.state.il.us/exhibits/symbols/mineral.html"
+     },
+     {
+      "t": "University of Minnesota: fluorite",
+      "u": "https://commonminerals.esci.umn.edu/minerals-f/fluorite"
+     }
+    ],
+    "forName": "Green fluorite",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
+   },
    "photos": []
   },
   {
@@ -1096,6 +1805,128 @@
    "color": "Tan, dark gray-green, pink spots",
    "where": "Salted gem mine, North Carolina",
    "notes": "Scratches glass. Tan orbs with radiating texture outlined in dark gray-green matrix, a few pink spots. Salted-mine material is usually imported, so the original source is unknown. Hardness about 6.5. Copied from the spreadsheet; no photo yet.",
+   "guide": {
+    "avoid": [
+     "Harsh chemicals.",
+     "Heat, ultrasonic cleaners and harsh chemicals if the piece might be dyed."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Jasper is a tough, opaque form of quartz, about 6.5–7 in hardness. Very durable.",
+     "Fine on open display."
+    ],
+    "cleaning": [
+     "Rinse with warm, soapy water and a soft brush, then dry with a cloth."
+    ],
+    "dontTumbleWith": [
+     "Green fluorite",
+     "Pyrite",
+     "Peacock ore",
+     "Fossils"
+    ],
+    "hardness": 6.5,
+    "rotary": {
+     "bits": [
+      "Diamond burrs and diamond wheel points, about 120–180 grit, for shaping",
+      "Diamond or silicon carbide sanding discs/drums from about 400 up to 3000 grit",
+      "Felt or leather polishing wheel with cerium oxide (best for quartz) or aluminum oxide"
+     ],
+     "steps": [
+      "Clamp or firmly hold the stone and keep it and the bit wet the whole time (a shallow dish of water or a drip); this cools the stone and keeps silica dust down.",
+      "Wear safety glasses and a dust mask, and keep the tool's motor away from the water.",
+      "The dark matrix around the orbs may be a little softer, so check for low spots as you sand and keep the pressure even.",
+      "Shape with a diamond burr at low to medium speed and a light touch; pressing hard burns out the bit and heats the stone.",
+      "Smooth out the scratches with finer and finer discs, rinsing and checking under good light before each step.",
+      "Polish with a felt wheel and cerium oxide or aluminum oxide paste. Skip the red rouge that comes with Dremel kits; it's iron oxide and can stain cracks and pits."
+     ],
+     "verdict": "Yes"
+    },
+    "similar": [
+     {
+      "q": "orbicular leopard skin jasper",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=orbicular+leopard+skin+jasper"
+     },
+     {
+      "q": "orbicular leopard skin jasper",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=orbicular+leopard+skin+jasper"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Gemstones.com: jasper care",
+      "u": "https://gemstones.com/gemopedia/jasper"
+     },
+     {
+      "t": "RockTumbler.com: red jasper tumbling recipe",
+      "u": "https://rocktumbler.com/rough/red-jasper.shtml"
+     },
+     {
+      "t": "How to Find Rocks: cutting and polishing jasper",
+      "u": "https://howtofindrocks.com/how-to-cut-and-polish-jasper/"
+     },
+     {
+      "t": "Rock Seeker: polishing stones with a Dremel",
+      "u": "https://rockseeker.com/?p=6450"
+     }
+    ],
+    "tumbleNote": "Check after coarse grit for pitting in the darker matrix and give it extra coarse time if needed. Polishing brings out the orb pattern.",
+    "tumbleVerdict": "Tumbles well with the quartz group",
+    "tumbleWith": [
+     "Picture jasper",
+     "Quartz",
+     "Rose quartz",
+     "Tiger's eye",
+     "Blue quartz"
+    ],
+    "updated": "2026-12-21",
+    "videos": [
+     {
+      "n": "The five tumbling steps for jasper and agate.",
+      "t": "Rock Tumbling Basics! A Guide for Tumbling Agates and Jasper!",
+      "u": "https://www.youtube.com/watch?v=fqef2w563Qc"
+     },
+     {
+      "n": "Fancy jasper through a small rotary tumbler.",
+      "t": "Rock Tumbling with Jasper - start to finish",
+      "u": "https://www.youtube.com/watch?v=Y8iGxCyfMP8"
+     },
+     {
+      "n": "Diamond grinding bits to shape, wet/dry sanding discs to polish a quartz-family stone.",
+      "t": "Dremel Rock Polishing - Moss Agate",
+      "u": "https://www.youtube.com/watch?v=wpFCKmvfddA"
+     }
+    ]
+   },
+   "facts": {
+    "made": {
+     "t": "Despite the name, usually not true jasper. It is rhyolite, a volcanic rock of quartz and feldspar, often hardened by extra silica.",
+     "u": "Depends on the ID, which is a likely one."
+    },
+    "forms": {
+     "t": "Thick lava cooled and tiny crystals grew outward from points, making round spots.",
+     "u": "How the spots form is still studied."
+    },
+    "found": {
+     "t": "Mostly northern Mexico.",
+     "u": ""
+    },
+    "idu": "Likely, not certain.",
+    "sources": [
+     {
+      "t": "Stonemania: leopardskin jasper is rhyolite",
+      "u": "https://www.stonemania.co.uk/buy/tumbled-stones/leopardskin-jasper-crystals-detail"
+     },
+     {
+      "t": "New Mexico Bureau of Geology: rhyolite spherulites",
+      "u": "https://geoinfo.nmt.edu/museum/nmms/abstracts/view.cfm?aid=232"
+     }
+    ],
+    "forName": "Orbicular / leopard skin jasper (likely)",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research"
+   },
    "photos": []
   },
   {
@@ -1105,6 +1936,124 @@
    "count": 1,
    "stage": "Raw",
    "notes": "Identified from photo: opaque red, cream and gray bands with smooth curved (conchoidal) breaks. Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "guide": {
+    "avoid": [
+     "Harsh chemicals.",
+     "Heat, ultrasonic cleaners and harsh chemicals if the piece might be dyed."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Jasper is a tough, opaque form of quartz, about 6.5–7 in hardness. Very durable.",
+     "Fine on open display."
+    ],
+    "cleaning": [
+     "Rinse with warm, soapy water and a soft brush, then dry with a cloth."
+    ],
+    "dontTumbleWith": [
+     "Green fluorite",
+     "Pyrite",
+     "Peacock ore",
+     "Fossils"
+    ],
+    "hardness": 7,
+    "rotary": {
+     "bits": [
+      "Diamond burrs and diamond wheel points, about 120–180 grit, for shaping",
+      "Diamond or silicon carbide sanding discs/drums from about 400 up to 3000 grit",
+      "Felt or leather polishing wheel with cerium oxide (best for quartz) or aluminum oxide"
+     ],
+     "steps": [
+      "Clamp or firmly hold the stone and keep it and the bit wet the whole time (a shallow dish of water or a drip); this cools the stone and keeps silica dust down.",
+      "Wear safety glasses and a dust mask, and keep the tool's motor away from the water.",
+      "Jasper is a great Dremel stone: it shapes evenly and takes a high polish. Try a flat face or a small cabochon to show the bands.",
+      "Shape with a diamond burr at low to medium speed and a light touch; pressing hard burns out the bit and heats the stone.",
+      "Smooth out the scratches with finer and finer discs, rinsing and checking under good light before each step.",
+      "Polish with a felt wheel and cerium oxide or aluminum oxide paste. Skip the red rouge that comes with Dremel kits; it's iron oxide and can stain cracks and pits."
+     ],
+     "verdict": "Yes"
+    },
+    "similar": [
+     {
+      "q": "polychrome jasper",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=polychrome+jasper"
+     },
+     {
+      "q": "polychrome jasper",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=polychrome+jasper"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Gemstones.com: jasper care",
+      "u": "https://gemstones.com/gemopedia/jasper"
+     },
+     {
+      "t": "RockTumbler.com: red jasper tumbling recipe",
+      "u": "https://rocktumbler.com/rough/red-jasper.shtml"
+     },
+     {
+      "t": "How to Find Rocks: cutting and polishing jasper",
+      "u": "https://howtofindrocks.com/how-to-cut-and-polish-jasper/"
+     },
+     {
+      "t": "Rock Seeker: polishing stones with a Dremel",
+      "u": "https://rockseeker.com/?p=6450"
+     }
+    ],
+    "tumbleNote": "Standard four-stage tumble works well; jasper is hard to mess up. Aluminum oxide polish gives a bright shine.",
+    "tumbleVerdict": "Excellent tumbler with the quartz group",
+    "tumbleWith": [
+     "Orbicular jasper",
+     "Quartz",
+     "Rose quartz",
+     "Tiger's eye",
+     "Blue quartz"
+    ],
+    "updated": "2026-12-21",
+    "videos": [
+     {
+      "n": "Picture jasper from coarse grit to polish, with the timeline for each stage.",
+      "t": "How to Rock Tumble Picture Jasper",
+      "u": "https://www.youtube.com/watch?v=68Whw2Cbo2g"
+     },
+     {
+      "n": "Mookaite and polychrome jasper in a small rotary tumbler.",
+      "t": "Rock Tumbling with Jasper - start to finish",
+      "u": "https://www.youtube.com/watch?v=Y8iGxCyfMP8"
+     },
+     {
+      "n": "Shaping with diamond bits, sanding and polishing, plus time and cost.",
+      "t": "How to Polish Rocks with a Dremel (Step-by-Step Guide)",
+      "u": "https://www.youtube.com/watch?v=kW6uyURbRYU"
+     }
+    ]
+   },
+   "facts": {
+    "made": {
+     "t": "Jasper: very fine-grained quartz made opaque by iron oxides and clay. Iron gives the reds and yellows.",
+     "u": ""
+    },
+    "forms": {
+     "t": "Silica-rich water soaked into soft sediment or volcanic ash and cemented it. Iron moving through left the bands.",
+     "u": ""
+    },
+    "found": {
+     "t": "Polychrome jasper comes from one area of Madagascar. Picture jasper is best known from Oregon and Idaho.",
+     "u": "Which of the two yours is isn't settled."
+    },
+    "idu": "Jasper is likely. Polychrome or picture type isn't settled.",
+    "sources": [
+     {
+      "t": "FossilEra: polychrome jasper, Madagascar",
+      "u": "https://www.fossilera.com/minerals/6-4-free-standing-polished-brecciated-polychrome-jasper-madagascar"
+     }
+    ],
+    "forName": "Polychrome / picture jasper",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research"
+   },
    "photos": []
   },
   {
@@ -1114,6 +2063,131 @@
    "count": 1,
    "stage": "Raw",
    "notes": "Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "guide": {
+    "avoid": [
+     "Sudden temperature changes; quartz can crack if a cool crystal goes into hot water.",
+     "Ultrasonic and steam cleaners on crystals with cracks or inclusions.",
+     "Iron Out or acid soaks if the piece has calcite or other soft minerals on it."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Quartz is 7 in hardness and very durable.",
+     "Fine on open display; clear quartz doesn't fade."
+    ],
+    "cleaning": [
+     "Wash with water, a little dish soap and a soft toothbrush.",
+     "For rusty iron stains on crystals, collectors soak them in an iron-stain remover like Iron Out; follow the label and wear gloves.",
+     "Keep the water about the same temperature as the crystal."
+    ],
+    "dontTumbleWith": [
+     "Green fluorite",
+     "Pyrite",
+     "Peacock ore",
+     "Fossils"
+    ],
+    "hardness": 7,
+    "rotary": {
+     "bits": [
+      "Diamond burrs and diamond wheel points, about 120–180 grit, for shaping",
+      "Diamond or silicon carbide sanding discs/drums from about 400 up to 3000 grit",
+      "Felt or leather polishing wheel with cerium oxide (best for quartz) or aluminum oxide"
+     ],
+     "steps": [
+      "Clamp or firmly hold the stone and keep it and the bit wet the whole time (a shallow dish of water or a drip); this cools the stone and keeps silica dust down.",
+      "Wear safety glasses and a dust mask, and keep the tool's motor away from the water.",
+      "Crystal quartz is chippy and sensitive to heat, so work slowly, keep it cool and wet, and stop if you see tiny chips at the edges.",
+      "Shape with a diamond burr at low to medium speed and a light touch; pressing hard burns out the bit and heats the stone.",
+      "Smooth out the scratches with finer and finer discs, rinsing and checking under good light before each step.",
+      "Polish with a felt wheel and cerium oxide or aluminum oxide paste. Skip the red rouge that comes with Dremel kits; it's iron oxide and can stain cracks and pits."
+     ],
+     "verdict": "Careful"
+    },
+    "similar": [
+     {
+      "q": "quartz crystal specimen",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=quartz+crystal+specimen"
+     },
+     {
+      "q": "quartz crystal specimen",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=quartz+crystal+specimen"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Georgia Mineral Society: cleaning quartz",
+      "u": "https://gamineral.org/writings/cleanquartz-carter.html"
+     },
+     {
+      "t": "MineralFYI: how to clean minerals safely",
+      "u": "https://mineralfyi.com/guide/how-to-clean-minerals-safely/"
+     },
+     {
+      "t": "New Mexico Mineral Symposium: cleaning mineral specimens",
+      "u": "https://geoinfo.nmt.edu/museum/nmms/abstracts/view.cfm?aid=334"
+     },
+     {
+      "t": "RockTumbler.com: rock tumbler instructions",
+      "u": "https://rocktumbler.com/tips/rock-tumbler-instructions"
+     },
+     {
+      "t": "Ganoksin: polishing quartz with a Dremel",
+      "u": "https://orchid.ganoksin.com/t/polishing-ametrine-rough-with-a-dremel-tool/15978"
+     }
+    ],
+    "tumbleNote": "Use plenty of ceramic media to cushion it, and don't run fine grit or polish longer than needed, or it bruises (white frosty marks).",
+    "tumbleVerdict": "Tumbles easily with the quartz group",
+    "tumbleWith": [
+     "Rose quartz",
+     "Tiger's eye",
+     "Picture jasper",
+     "Orbicular jasper",
+     "Blue quartz"
+    ],
+    "updated": "2026-12-21",
+    "videos": [
+     {
+      "n": "Cleaning up between stages and running quartz in medium grit.",
+      "t": "Rock Tumbling Quartz - Step 2 - Fine Shaping with Medium Grit",
+      "u": "https://www.youtube.com/watch?v=29FQC-U445o"
+     },
+     {
+      "n": "Cleaning quartz crystals with water and dish soap.",
+      "t": "HOW TO - Cleaning Crystals",
+      "u": "https://www.youtube.com/watch?v=wT358AQO30g"
+     },
+     {
+      "n": "A gentler way to lift rust and scale from quartz.",
+      "t": "How to Clean Quartz Crystals with OxyClean",
+      "u": "https://www.youtube.com/watch?v=0ZpM5m1GnT0"
+     }
+    ]
+   },
+   "facts": {
+    "made": {
+     "t": "Silicon dioxide: silicon and oxygen, two of the most common elements in Earth's crust.",
+     "u": ""
+    },
+    "forms": {
+     "t": "Grows from hot, silica-rich water in cracks and hollows, and also as granite cools.",
+     "u": ""
+    },
+    "found": {
+     "t": "Almost everywhere. Arkansas and Brazil are famous for clear crystals.",
+     "u": ""
+    },
+    "sources": [
+     {
+      "t": "Arkansas Geological Survey: quartz",
+      "u": "https://geology.arkansas.gov/minerals/industrial/Quartz-(Industrial).html"
+     }
+    ],
+    "forName": "Quartz",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
+   },
    "photos": []
   },
   {
@@ -1123,6 +2197,128 @@
    "count": 1,
    "stage": "Raw",
    "notes": "Identified from photo: pale pink, glassy, curved shell-like breaks, no flat planes. Confirm: it scratches glass. Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "guide": {
+    "avoid": [
+     "Ultrasonic and steam cleaners.",
+     "Heat and sudden temperature changes."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Rose quartz is 7 in hardness and durable, but often full of tiny cracks, so avoid knocks.",
+     "Keep it out of a sunny window. GIA calls it generally stable, but other gem sources warn the pink can fade over time in strong sun or heat."
+    ],
+    "cleaning": [
+     "Warm, soapy water and a soft brush is always safe. Rinse and dry."
+    ],
+    "dontTumbleWith": [
+     "Green fluorite",
+     "Pyrite",
+     "Peacock ore",
+     "Fossils"
+    ],
+    "hardness": 7,
+    "rotary": {
+     "bits": [
+      "Diamond burrs and diamond wheel points, about 120–180 grit, for shaping",
+      "Diamond or silicon carbide sanding discs/drums from about 400 up to 3000 grit",
+      "Felt or leather polishing wheel with cerium oxide (best for quartz) or aluminum oxide"
+     ],
+     "steps": [
+      "Clamp or firmly hold the stone and keep it and the bit wet the whole time (a shallow dish of water or a drip); this cools the stone and keeps silica dust down.",
+      "Wear safety glasses and a dust mask, and keep the tool's motor away from the water.",
+      "Crystal quartz is chippy and sensitive to heat, so work slowly, keep it cool and wet, and stop if you see tiny chips at the edges.",
+      "Shape with a diamond burr at low to medium speed and a light touch; pressing hard burns out the bit and heats the stone.",
+      "Smooth out the scratches with finer and finer discs, rinsing and checking under good light before each step.",
+      "Polish with a felt wheel and cerium oxide or aluminum oxide paste. Skip the red rouge that comes with Dremel kits; it's iron oxide and can stain cracks and pits."
+     ],
+     "verdict": "Careful"
+    },
+    "similar": [
+     {
+      "q": "rose quartz rough",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=rose+quartz+rough"
+     },
+     {
+      "q": "rose quartz rough",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=rose+quartz+rough"
+     }
+    ],
+    "sources": [
+     {
+      "t": "GIA: Rose quartz care and cleaning",
+      "u": "https://www.gia.edu/rose-quartz-care-cleaning"
+     },
+     {
+      "t": "Fire Mountain Gems: gemstone cleaning chart",
+      "u": "https://www.firemountaingems.com/learn/categories/essential-resources/charts/cleaninggemstones-charts.html"
+     },
+     {
+      "t": "RockTumbler.com: rose quartz tumbling recipe",
+      "u": "https://rocktumbler.com/rough/rose-quartz.shtml"
+     },
+     {
+      "t": "Ganoksin: polishing quartz with a Dremel",
+      "u": "https://orchid.ganoksin.com/t/polishing-ametrine-rough-with-a-dremel-tool/15978"
+     }
+    ],
+    "tumbleNote": "Fill the barrel about half rose quartz and half ceramic media. Large rough pieces may need 2+ weeks of coarse grit. Don't overrun fine grit or polish, to avoid bruising.",
+    "tumbleVerdict": "Tumbles well with the quartz group",
+    "tumbleWith": [
+     "Quartz",
+     "Tiger's eye",
+     "Picture jasper",
+     "Orbicular jasper",
+     "Blue quartz"
+    ],
+    "updated": "2026-12-21",
+    "videos": [
+     {
+      "n": "Rose quartz through a Lortone rotary and a Lot-O vibratory tumbler.",
+      "t": "Rock Tumbling: Rose quartz from start to finish",
+      "u": "https://www.youtube.com/watch?v=l1JxMvQ2fks"
+     },
+     {
+      "n": "One piece of rose quartz tumbled and judged.",
+      "t": "How Well Will it Tumble? - Rose Quartz",
+      "u": "https://www.youtube.com/watch?v=OM07wQJlJ1o"
+     },
+     {
+      "n": "Cleaning up between stages and running quartz in medium grit.",
+      "t": "Rock Tumbling Quartz - Step 2 - Fine Shaping with Medium Grit",
+      "u": "https://www.youtube.com/watch?v=29FQC-U445o"
+     }
+    ]
+   },
+   "facts": {
+    "made": {
+     "t": "Quartz (silicon dioxide). The pink comes from microscopic mineral fibers, close to but not quite the mineral dumortierite.",
+     "u": ""
+    },
+    "forms": {
+     "t": "Grows as solid masses rather than crystals, mostly in coarse granite-like veins called pegmatites and sometimes in hot-water veins.",
+     "u": ""
+    },
+    "found": {
+     "t": "Brazil, Madagascar, India and Sri Lanka are well-known sources. South Dakota also has it.",
+     "u": ""
+    },
+    "sources": [
+     {
+      "t": "Caltech: origin of rose quartz color",
+      "u": "https://authors.library.caltech.edu/37902"
+     },
+     {
+      "t": "GIA: rose quartz",
+      "u": "https://www.gia.edu/rose-quartz-description"
+     }
+    ],
+    "forName": "Rose quartz",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
+   },
    "photos": []
   },
   {
@@ -1132,6 +2328,128 @@
    "count": 1,
    "stage": "Raw",
    "notes": "Identified from photo: pale pink/lavender, frosted, chunky breaks with a few yellow patches. Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "guide": {
+    "avoid": [
+     "Ultrasonic and steam cleaners.",
+     "Heat and sudden temperature changes."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Rose quartz is 7 in hardness and durable, but often full of tiny cracks, so avoid knocks.",
+     "Keep it out of a sunny window. GIA calls it generally stable, but other gem sources warn the pink can fade over time in strong sun or heat."
+    ],
+    "cleaning": [
+     "Warm, soapy water and a soft brush is always safe. Rinse and dry."
+    ],
+    "dontTumbleWith": [
+     "Green fluorite",
+     "Pyrite",
+     "Peacock ore",
+     "Fossils"
+    ],
+    "hardness": 7,
+    "rotary": {
+     "bits": [
+      "Diamond burrs and diamond wheel points, about 120–180 grit, for shaping",
+      "Diamond or silicon carbide sanding discs/drums from about 400 up to 3000 grit",
+      "Felt or leather polishing wheel with cerium oxide (best for quartz) or aluminum oxide"
+     ],
+     "steps": [
+      "Clamp or firmly hold the stone and keep it and the bit wet the whole time (a shallow dish of water or a drip); this cools the stone and keeps silica dust down.",
+      "Wear safety glasses and a dust mask, and keep the tool's motor away from the water.",
+      "Crystal quartz is chippy and sensitive to heat, so work slowly, keep it cool and wet, and stop if you see tiny chips at the edges.",
+      "Shape with a diamond burr at low to medium speed and a light touch; pressing hard burns out the bit and heats the stone.",
+      "Smooth out the scratches with finer and finer discs, rinsing and checking under good light before each step.",
+      "Polish with a felt wheel and cerium oxide or aluminum oxide paste. Skip the red rouge that comes with Dremel kits; it's iron oxide and can stain cracks and pits."
+     ],
+     "verdict": "Careful"
+    },
+    "similar": [
+     {
+      "q": "pale rose quartz rough",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=pale+rose+quartz+rough"
+     },
+     {
+      "q": "pale rose quartz rough",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=pale+rose+quartz+rough"
+     }
+    ],
+    "sources": [
+     {
+      "t": "GIA: Rose quartz care and cleaning",
+      "u": "https://www.gia.edu/rose-quartz-care-cleaning"
+     },
+     {
+      "t": "Fire Mountain Gems: gemstone cleaning chart",
+      "u": "https://www.firemountaingems.com/learn/categories/essential-resources/charts/cleaninggemstones-charts.html"
+     },
+     {
+      "t": "RockTumbler.com: rose quartz tumbling recipe",
+      "u": "https://rocktumbler.com/rough/rose-quartz.shtml"
+     },
+     {
+      "t": "Ganoksin: polishing quartz with a Dremel",
+      "u": "https://orchid.ganoksin.com/t/polishing-ametrine-rough-with-a-dremel-tool/15978"
+     }
+    ],
+    "tumbleNote": "Fill the barrel about half rose quartz and half ceramic media. Extra coarse-grit time can grind off the yellow iron-stained spots. Don't overrun fine grit or polish, to avoid bruising.",
+    "tumbleVerdict": "Tumbles well with the quartz group",
+    "tumbleWith": [
+     "Quartz",
+     "Tiger's eye",
+     "Picture jasper",
+     "Orbicular jasper",
+     "Blue quartz"
+    ],
+    "updated": "2026-12-21",
+    "videos": [
+     {
+      "n": "Rose quartz through a Lortone rotary and a Lot-O vibratory tumbler.",
+      "t": "Rock Tumbling: Rose quartz from start to finish",
+      "u": "https://www.youtube.com/watch?v=l1JxMvQ2fks"
+     },
+     {
+      "n": "One piece of rose quartz tumbled and judged.",
+      "t": "How Well Will it Tumble? - Rose Quartz",
+      "u": "https://www.youtube.com/watch?v=OM07wQJlJ1o"
+     },
+     {
+      "n": "Cleaning up between stages and running quartz in medium grit.",
+      "t": "Rock Tumbling Quartz - Step 2 - Fine Shaping with Medium Grit",
+      "u": "https://www.youtube.com/watch?v=29FQC-U445o"
+     }
+    ]
+   },
+   "facts": {
+    "made": {
+     "t": "Quartz (silicon dioxide). The pink comes from microscopic mineral fibers, close to but not quite the mineral dumortierite. The yellow patches are probably iron stain or feldspar.",
+     "u": "The patches haven't been tested. Very pale pieces can also be ordinary quartz with a slight tint."
+    },
+    "forms": {
+     "t": "Grows as solid masses rather than crystals, mostly in coarse granite-like veins called pegmatites and sometimes in hot-water veins.",
+     "u": ""
+    },
+    "found": {
+     "t": "Brazil, Madagascar, India and Sri Lanka are well-known sources. South Dakota also has it.",
+     "u": ""
+    },
+    "sources": [
+     {
+      "t": "Caltech: origin of rose quartz color",
+      "u": "https://authors.library.caltech.edu/37902"
+     },
+     {
+      "t": "GIA: rose quartz",
+      "u": "https://www.gia.edu/rose-quartz-description"
+     }
+    ],
+    "forName": "Rose quartz #2 (pale)",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
+   },
    "photos": []
   },
   {
@@ -1141,6 +2459,129 @@
    "count": 1,
    "stage": "Raw",
    "notes": "Identified from photo: golden fibrous layer with dark brown ironstone. Confirm: tilt under a light; a silky band of light that moves = tiger's eye. If it looks like wood grain with rings/knots and no moving shine, it may be petrified wood (same hardness, same care). Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "guide": {
+    "avoid": [
+     "Harsh chemicals like bleach and ammonia.",
+     "High heat, which can change its color."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Tiger's eye is about 7 in hardness and very durable.",
+     "Fine on open display."
+    ],
+    "cleaning": [
+     "Warm, soapy water and a soft cloth or brush; dry with a lint-free cloth."
+    ],
+    "dontTumbleWith": [
+     "Green fluorite",
+     "Pyrite",
+     "Peacock ore",
+     "Fossils"
+    ],
+    "hardness": 7,
+    "rotary": {
+     "bits": [
+      "Diamond burrs and diamond wheel points, about 120–180 grit, for shaping",
+      "Diamond or silicon carbide sanding discs/drums from about 400 up to 3000 grit",
+      "Felt or leather polishing wheel with cerium oxide (best for quartz) or aluminum oxide"
+     ],
+     "steps": [
+      "Clamp or firmly hold the stone and keep it and the bit wet the whole time (a shallow dish of water or a drip); this cools the stone and keeps silica dust down.",
+      "Wear safety glasses and a dust mask, and keep the tool's motor away from the water.",
+      "For the best moving band of light, make the polished face run along the length of the fibers.",
+      "Always grind it wet: the dust shouldn't be breathed.",
+      "Shape with a diamond burr at low to medium speed and a light touch; pressing hard burns out the bit and heats the stone.",
+      "Smooth out the scratches with finer and finer discs, rinsing and checking under good light before each step.",
+      "Polish with a felt wheel and cerium oxide or aluminum oxide paste. Skip the red rouge that comes with Dremel kits; it's iron oxide and can stain cracks and pits."
+     ],
+     "verdict": "Yes"
+    },
+    "similar": [
+     {
+      "q": "tiger's eye rough",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=tiger's+eye+rough"
+     },
+     {
+      "q": "tiger's eye rough",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=tiger's+eye+rough"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Geology.com: tiger's-eye",
+      "u": "https://geology.com/gemstones/tiger-eye"
+     },
+     {
+      "t": "Minerals.net: tiger's eye",
+      "u": "https://www.minerals.net/gemstone/tiger-s-eye"
+     },
+     {
+      "t": "RockTumbler.com: tiger's-eye tumbling recipe",
+      "u": "https://rocktumbler.com/rough/tiger-eye.shtml"
+     },
+     {
+      "t": "Rock Seeker: polishing stones with a Dremel",
+      "u": "https://rockseeker.com/?p=6450"
+     }
+    ],
+    "tumbleNote": "Pieces over about an inch can chip; add ceramic media to cushion. The shine shows best once polished.",
+    "tumbleVerdict": "Tumbles well with the quartz group",
+    "tumbleWith": [
+     "Quartz",
+     "Rose quartz",
+     "Picture jasper",
+     "Orbicular jasper",
+     "Blue quartz"
+    ],
+    "updated": "2026-12-21",
+    "videos": [
+     {
+      "n": "Tiger's eye through every tumbling stage.",
+      "t": "TUMBLING TIGER'S EYE - From Start to Finish!",
+      "u": "https://www.youtube.com/watch?v=aT2BuT7IyDo"
+     },
+     {
+      "n": "About a kilo of tiger's eye tumbled over five weeks.",
+      "t": "Rock tumbling Tigers Eye start to finish",
+      "u": "https://www.youtube.com/watch?v=IyXg6NYria0"
+     },
+     {
+      "n": "Why tiger eye is an easy favorite for tumblers.",
+      "t": "Tiger Eye - Rocks in a Box 9",
+      "u": "https://www.youtube.com/watch?v=0WJCXIqh8WQ"
+     }
+    ]
+   },
+   "facts": {
+    "made": {
+     "t": "Quartz packed with fine crocidolite fibers (a blue asbestos mineral), mostly rusted to golden iron oxide. The dark brown layer is ironstone.",
+     "u": "Depends on the ID. If there's no moving band of light, it may be petrified wood."
+    },
+    "forms": {
+     "t": "In iron-rich rock that cracks open again and again. Each time, quartz and fibers grow together and seal the crack. The lined-up fibers make the moving band of light.",
+     "u": "Geologists used to say quartz simply replaced the fibers. A 2003 Penn State study found otherwise, and some still debate the steps."
+    },
+    "found": {
+     "t": "Mostly South Africa's Northern Cape. Western Australia has it too.",
+     "u": ""
+    },
+    "sources": [
+     {
+      "t": "Penn State: closer look at tiger's eye",
+      "u": "https://www.psu.edu/news/story/closer-look-tigers-eye-stone-gives-eye-opening-surprise"
+     },
+     {
+      "t": "EurekAlert: how tiger's eye forms",
+      "u": "https://www.eurekalert.org/news-releases/904996"
+     }
+    ],
+    "idu": "Likely, not certain. Tilt it under a light to check.",
+    "forName": "Tiger's eye (likely)",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research"
+   },
    "photos": []
   },
   {
@@ -1150,6 +2591,129 @@
    "count": 1,
    "stage": "Sanded / shaped",
    "notes": "Identified from photo: golden and brown bands with a blue-gray streak. Already smoothed. Hardness about 7. Copied from the spreadsheet; no photo yet.",
+   "guide": {
+    "avoid": [
+     "Harsh chemicals like bleach and ammonia.",
+     "High heat, which can change its color."
+    ],
+    "by": "Claude, from web research",
+    "care": [
+     "Tiger's eye is about 7 in hardness and very durable.",
+     "Fine on open display."
+    ],
+    "cleaning": [
+     "Warm, soapy water and a soft cloth or brush; dry with a lint-free cloth."
+    ],
+    "dontTumbleWith": [
+     "Green fluorite",
+     "Pyrite",
+     "Peacock ore",
+     "Fossils"
+    ],
+    "hardness": 7,
+    "rotary": {
+     "bits": [
+      "Diamond burrs and diamond wheel points, about 120–180 grit, for shaping",
+      "Diamond or silicon carbide sanding discs/drums from about 400 up to 3000 grit",
+      "Felt or leather polishing wheel with cerium oxide (best for quartz) or aluminum oxide"
+     ],
+     "steps": [
+      "Clamp or firmly hold the stone and keep it and the bit wet the whole time (a shallow dish of water or a drip); this cools the stone and keeps silica dust down.",
+      "Wear safety glasses and a dust mask, and keep the tool's motor away from the water.",
+      "For the best moving band of light, make the polished face run along the length of the fibers.",
+      "Always grind it wet: the dust shouldn't be breathed.",
+      "Shape with a diamond burr at low to medium speed and a light touch; pressing hard burns out the bit and heats the stone.",
+      "Smooth out the scratches with finer and finer discs, rinsing and checking under good light before each step.",
+      "Polish with a felt wheel and cerium oxide or aluminum oxide paste. Skip the red rouge that comes with Dremel kits; it's iron oxide and can stain cracks and pits."
+     ],
+     "verdict": "Yes"
+    },
+    "similar": [
+     {
+      "q": "tiger's eye hawk's eye tumbled",
+      "t": "Photos on Wikimedia Commons",
+      "u": "https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=tiger's+eye+hawk's+eye+tumbled"
+     },
+     {
+      "q": "tiger's eye hawk's eye tumbled",
+      "t": "Google Images",
+      "u": "https://www.google.com/search?tbm=isch&q=tiger's+eye+hawk's+eye+tumbled"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Geology.com: tiger's-eye",
+      "u": "https://geology.com/gemstones/tiger-eye"
+     },
+     {
+      "t": "Minerals.net: tiger's eye",
+      "u": "https://www.minerals.net/gemstone/tiger-s-eye"
+     },
+     {
+      "t": "RockTumbler.com: tiger's-eye tumbling recipe",
+      "u": "https://rocktumbler.com/rough/tiger-eye.shtml"
+     },
+     {
+      "t": "Rock Seeker: polishing stones with a Dremel",
+      "u": "https://rockseeker.com/?p=6450"
+     }
+    ],
+    "tumbleNote": "Already smoothed: run any pitted spots in coarse/medium, then pre-polish and polish. The blue-gray hawk's eye band will glow once polished.",
+    "tumbleVerdict": "Tumbles well with the quartz group",
+    "tumbleWith": [
+     "Quartz",
+     "Rose quartz",
+     "Picture jasper",
+     "Orbicular jasper",
+     "Blue quartz"
+    ],
+    "updated": "2026-12-21",
+    "videos": [
+     {
+      "n": "Tiger's eye through every tumbling stage.",
+      "t": "TUMBLING TIGER'S EYE - From Start to Finish!",
+      "u": "https://www.youtube.com/watch?v=aT2BuT7IyDo"
+     },
+     {
+      "n": "About a kilo of tiger's eye tumbled over five weeks.",
+      "t": "Rock tumbling Tigers Eye start to finish",
+      "u": "https://www.youtube.com/watch?v=IyXg6NYria0"
+     },
+     {
+      "n": "Why tiger eye is an easy favorite for tumblers.",
+      "t": "Tiger Eye - Rocks in a Box 9",
+      "u": "https://www.youtube.com/watch?v=0WJCXIqh8WQ"
+     }
+    ]
+   },
+   "facts": {
+    "made": {
+     "t": "Quartz packed with fine crocidolite fibers (a blue asbestos mineral), mostly rusted to golden iron oxide. The blue-gray streak is hawk's eye, where the fibers haven't rusted.",
+     "u": ""
+    },
+    "forms": {
+     "t": "In iron-rich rock that cracks open again and again. Each time, quartz and fibers grow together and seal the crack. The lined-up fibers make the moving band of light.",
+     "u": "Geologists used to say quartz simply replaced the fibers. A 2003 Penn State study found otherwise, and some still debate the steps."
+    },
+    "found": {
+     "t": "Mostly South Africa's Northern Cape. Western Australia has it too.",
+     "u": ""
+    },
+    "sources": [
+     {
+      "t": "Penn State: closer look at tiger's eye",
+      "u": "https://www.psu.edu/news/story/closer-look-tigers-eye-stone-gives-eye-opening-surprise"
+     },
+     {
+      "t": "EurekAlert: how tiger's eye forms",
+      "u": "https://www.eurekalert.org/news-releases/904996"
+     }
+    ],
+    "forName": "Tiger's eye #2",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
+   },
    "photos": []
   },
   {
@@ -1232,6 +2796,46 @@
       "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
      }
     ]
+   },
+   "facts": {
+    "made": {
+     "t": "Fossil tooth: hard enamel-like coat over dentine, both calcium phosphate (apatite).",
+     "u": ""
+    },
+    "forms": {
+     "t": "Shed by a living shark, buried in seabed sediment, then slowly mineralized.",
+     "u": ""
+    },
+    "found": {
+     "t": "Crow shark teeth turn up worldwide and are very common in Morocco's phosphate mines. Young megalodon teeth come from places like the Carolinas and Florida.",
+     "u": "Which list applies depends on which shark it is."
+    },
+    "age": {
+     "t": "About 70 million years if it is a Moroccan crow shark. About 20 to 3.6 million years if it is a young megalodon.",
+     "u": "These are two very different ages, and the photo can't settle it."
+    },
+    "critter": {
+     "t": "Possibly a crow shark (Squalicorax), a mid-sized shark that hunted and scavenged in dinosaur times. Or a young megalodon.",
+     "u": "Not settled. A photo of both faces and the root would help."
+    },
+    "idu": "Two candidates: crow shark or young megalodon.",
+    "sources": [
+     {
+      "t": "Palaeovertebrata: Squalicorax from Morocco",
+      "u": "https://palaeovertebrata.com/Articles/sendFile/52/published_article"
+     },
+     {
+      "t": "FossilEra: crow shark teeth, Khouribga",
+      "u": "https://www.fossilera.com/products/bulk-fossil-squalicorax-crow-shark-teeth-single-tooth"
+     },
+     {
+      "t": "Natural History Museum: megalodon",
+      "u": "https://nhm.ac.uk/discover/megalodon--the-truth-about-the-largest-shark-that-ever-lived.html"
+     }
+    ],
+    "forName": "Small serrated shark tooth",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research"
    },
    "photos": [
     "photos/47a8fb27d5de2a19ca5e95d64ebfbbd9.jpg"
@@ -1318,6 +2922,42 @@
      }
     ]
    },
+   "facts": {
+    "made": {
+     "t": "Mostly calcite from the trilobite's own shell, in hardened mudstone, with rusty iron staining.",
+     "u": "The rust and rock type are judged from the photo."
+    },
+    "forms": {
+     "t": "Trilobites were buried by mud on the seafloor. The mud became rock, and lumps that hardened around the animal protected it.",
+     "u": ""
+    },
+    "found": {
+     "t": "This type is common from Morocco, where many are sold, and Flexicalymene is also well known from Ohio, Indiana and Kentucky.",
+     "u": "Moroccan is my guess from the look. Moroccan pieces are sometimes repaired or partly carved, so check for glue or filler."
+    },
+    "age": {
+     "t": "Around 450 million years (Late Ordovician), if it is Flexicalymene.",
+     "u": "The age rests on that ID."
+    },
+    "critter": {
+     "t": "An armored sea animal related to crabs and insects. It crawled on the seafloor and could roll up and lock its shell for protection.",
+     "u": "Trilobite is certain. The exact kind, Flexicalymene, is likely."
+    },
+    "sources": [
+     {
+      "t": "The Fossil Forum: Flexicalymene ouzregui",
+      "u": "https://www.thefossilforum.com/collections-database/arthropods/trilobites/flexicalymene-ouzregui-destombes-1966-r1720/"
+     },
+     {
+      "t": "DigiMorph, UT Austin: Flexicalymene",
+      "u": "https://digimorph.geo.utexas.edu/specimens/Flexicalymene_meeki/"
+     }
+    ],
+    "forName": "Trilobite",
+    "updated": "2026-12-22",
+    "by": "Claude, from web research",
+    "idu": ""
+   },
    "photos": [
     "photos/2317a394ddcf1b6d11d224c2e99a2441.jpg"
    ]
@@ -1381,6 +3021,33 @@
       "u": "https://www.youtube.com/watch?v=5APgk_kdAqI"
      }
     ]
+   },
+   "facts": {
+    "made": {
+     "t": "Unknown.",
+     "u": "It hasn't been identified. Hardness and a drop of vinegar on a hidden spot would be good first clues."
+    },
+    "forms": {
+     "t": "Unknown until we know what it is.",
+     "u": "If the ridges are from a shell, it formed as a seabed fossil."
+    },
+    "found": {
+     "t": "Unknown.",
+     "u": "Can't say without an ID."
+    },
+    "age": {
+     "t": "Unknown.",
+     "u": "It may not even be a fossil."
+    },
+    "critter": {
+     "t": "Possibly a ribbed shell or a bit of bone, or no critter at all.",
+     "u": "Low confidence. Photograph the other side and an edge."
+    },
+    "idu": "Not identified yet.",
+    "sources": [],
+    "forName": "Unidentified ribbed piece",
+    "updated": "2026-12-22",
+    "by": "Claude, general knowledge (no web source yet)"
    },
    "photos": [
     "photos/51e93945d1203d3b9d3406b45d3924ab.jpg"
